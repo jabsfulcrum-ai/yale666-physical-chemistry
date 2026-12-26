@@ -1,0 +1,28 @@
+
+bed(9.213,-2.134,.317,2.674)
+group=collection('02 • Three selectable cartridges')
+bank(-1.789,-.011,5.289,2.628,.274,'Iron',-.292)
+box('Sample field',(-1.789,-.074,-.107),(4.764,2.157,.066),'Black',.071)
+for i,l in enumerate(['KCl','MgCl2','AlCl3']):
+ x=-3.337+1.548*i
+ barrel('Cartridge',x,1.396,2.271,.418,'Glass')
+ barrel('Lid',x,2.251,2.366,.448,'Iron',n=12)
+ barrel('Metering ring',x,1.461,1.551,.433,'Brushed')
+ barrel('Adapter',x,1.278,1.417,.181,'Black')
+ plate(l,(x,1.92,.462),.865,.254)
+silverRail(-4.019,.441,1.236,.417)
+ring('Selected pump',(-3.337,1.236,.417),.119,.366,'Steel','x',.054,'moveXtarget')
+cursor('moveXtarget',-3.337,1.139,.584,.303,.047)
+bank(-1.789,-1.71,5.312,.853,1.696)
+box('Dose strip',(-1.789,-1.678,.911),(4.941,.609,.062),'Ivory',.034)
+ticks(-3.923,-1.889,.959,4.268,40,.122)
+for j in range(9):text(format(j/4,'.2f'),(-3.923+.5335*j,-1.596,.961),.149,'Ink')
+cursor('moveXdose',-3.923,-1.844,1.009,.044,.206)
+group=collection('03 • Relative coagulating power')
+bank(2.941,-.142,2.977,3.978,1.487)
+ranges[code]=((0,2),(0,550))
+dial(1,2.941,.629,1.037,z=.971)
+plate('KCl = 1',(2.941,-.747,.838),1.477,.234)
+ctrl(2.246,-1.489,'wheel',.418,.922)
+ctrl(3.617,-1.541,'selector',.319,.922)
+

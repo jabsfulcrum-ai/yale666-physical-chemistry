@@ -1,0 +1,32 @@
+
+bed(9.236,-2.188,.296,2.747)
+group=collection('02 • Suspended sedimentation pan')
+X=1.815
+bank(X,-1.951,3.211,.47,2.609)
+barrel('Measuring column',X,-1.77,1.862,1.17,'Glass',bore=1.128)
+for y in [-1.733,1.857]:barrel('Gasket',X,y-.043,y+.043,1.212,'Steel',bore=1.121)
+barrel('Collector',X,-1.621,-1.551,1.082,'Brushed')
+for sg in [-1,1]:
+ x=X+sg*.945
+ barrel('Hanger',x,-1.571,1.982,.021,'Chrome')
+ ring('Lock',(x,2.053,0),.086,.187,'Black',n=8)
+ screw(x,2.053,.109,r=.038)
+silverRail(-.623,2.879,2.051,0,.068)
+barrel('Stand',-.481,-2.171,2.183,.112,'Steel',n=8)
+barrel('Stand boss',-.481,-2.18,-1.873,.227,'Chrome')
+barrel('Support',3.423,-2.178,1.935,.079,'Chrome')
+box('Depth ruler',(3.699,.085,.274),(1.055,3.693,.123),'Ivory',.036)
+ticks(3.234,-1.51,.353,3.087,50,.214,True)
+for j in range(11):text(str(10*j),(3.875,1.577-j*.3087,.363),.161,'Ink')
+text('mm',(3.777,1.758,.359),.153,'Ink')
+cursor('moveYdepth',3.087,1.577,.496,.722,.035)
+group=collection('03 • Clock and particle diameter')
+bank(-2.752,-.251,3.558,3.869,1.348)
+ranges[code]=((0,300),(0,100))
+dial(0,-2.76,.553,1.025,z=.88)
+box('Particle strip',(-2.762,-.82,.761),(2.951,.519,.071),'Black',.029)
+for j in range(3):text(str(5*2**j)+' um',(-3.545+.784*j,-.747,.806),.159,'Ivory')
+cursor('moveXd',-3.545,-.968,.847,.473,.038)
+ctrl(-3.569,-1.577,'wheel',.398,.846)
+ctrl(-1.974,-1.638,'selector',.324,.846)
+

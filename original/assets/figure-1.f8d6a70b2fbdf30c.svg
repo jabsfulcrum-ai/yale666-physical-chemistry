@@ -1,0 +1,228 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" role="img" aria-labelledby="title desc" font-family="system-ui, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title id="title">节流时，两端的功怎样相加？</title><desc id="desc">绝热筒内的固定多孔塞隔开两侧。左活塞把高压气体推过多孔塞，右侧气体膨胀推动右活塞。按外界对系统做功取正，入口和出口的功一正一负。</desc>
+<rect x="0" y="0" width="1280" height="800" fill="#0d0d0d" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="250" height="8" fill="#ff4f1f" stroke="none" stroke-width="2"/>
+<path d="M250 0L250 9" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M262 0L262 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M274 0L274 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M286 0L286 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M298 0L298 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M310 0L310 9" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M322 0L322 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M334 0L334 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M346 0L346 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M358 0L358 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M370 0L370 9" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M382 0L382 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M394 0L394 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M406 0L406 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M418 0L418 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M430 0L430 9" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M442 0L442 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M454 0L454 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M466 0L466 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M478 0L478 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M490 0L490 9" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M502 0L502 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M514 0L514 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M526 0L526 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M538 0L538 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M550 0L550 9" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M562 0L562 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M574 0L574 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M586 0L586 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M598 0L598 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M610 0L610 9" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M622 0L622 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M634 0L634 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M646 0L646 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M658 0L658 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M670 0L670 9" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M682 0L682 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M694 0L694 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M706 0L706 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M718 0L718 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M730 0L730 9" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M742 0L742 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M754 0L754 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M766 0L766 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M778 0L778 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M790 0L790 9" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M802 0L802 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M814 0L814 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M826 0L826 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M838 0L838 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M850 0L850 9" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M862 0L862 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M874 0L874 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M886 0L886 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M898 0L898 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M910 0L910 9" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M922 0L922 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M934 0L934 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M946 0L946 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M958 0L958 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M970 0L970 9" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M982 0L982 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M994 0L994 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1006 0L1006 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1018 0L1018 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1030 0L1030 9" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1042 0L1042 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1054 0L1054 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1066 0L1066 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1078 0L1078 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1090 0L1090 9" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1102 0L1102 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1114 0L1114 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1126 0L1126 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1138 0L1138 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1150 0L1150 9" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1162 0L1162 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1174 0L1174 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1186 0L1186 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1198 0L1198 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1210 0L1210 9" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1222 0L1222 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1234 0L1234 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1246 0L1246 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1258 0L1258 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1270 0L1270 9" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M52 41H66L55 80H41ZM74 41H88L77 80H63Z" fill="#ff4f1f" stroke="none" stroke-linejoin="round" stroke-width="0"/>
+<text x="110" y="78" text-anchor="start" fill="#eeede8" font-weight="800" font-size="45" >节流时，两端的功怎样相加？</text>
+<text x="43" y="126" text-anchor="start" fill="#bebdb5" font-weight="500" font-size="26" >跟随同一份气体，左端维持高压，右端维持低压。</text>
+<text x="1229" y="73" text-anchor="end" fill="#bebdb5" font-weight="600" font-size="22" font-family="Menlo, Consolas, monospace">BOUNDARY WORK</text>
+<text x="1229" y="123" text-anchor="end" fill="#ff754e" font-weight="700" font-size="25" font-family="Menlo, Consolas, monospace">§ 2.11   /   01</text>
+<path d="M42 151L1238 151" fill="none" stroke="#494944" stroke-width="2"/>
+<defs><pattern id="insulation" width="11" height="11" patternUnits="userSpaceOnUse"><path d="M-2 2L2 -2M0 11L11 0M9 13L13 9" stroke="#bebdb5" stroke-width="2"/></pattern></defs>
+<path d="M895 177L895 678" fill="none" stroke="#494944" stroke-width="2"/>
+<text x="306" y="204" text-anchor="middle" fill="#eeede8" font-weight="650" font-size="25" >高压侧  p₁</text>
+<text x="497" y="204" text-anchor="middle" fill="#ff754e" font-weight="650" font-size="25" >多孔塞</text>
+<text x="720" y="204" text-anchor="middle" fill="#eeede8" font-weight="650" font-size="25" >低压侧  p₂</text>
+<text x="42" y="285" text-anchor="start" fill="#ff754e" font-weight="700" font-size="28" font-family="Menlo, Consolas, monospace">01</text>
+<text x="42" y="321" text-anchor="start" fill="#eeede8" font-weight="650" font-size="25" >始态</text>
+<rect x="171" y="231" width="686" height="17" fill="url(#insulation)" stroke="#bebdb5" stroke-width="2"/>
+<rect x="171" y="330" width="686" height="17" fill="url(#insulation)" stroke="#bebdb5" stroke-width="2"/>
+<rect x="248" y="249" width="230" height="80" fill="#37231d" stroke="none" stroke-width="2"/>
+<circle cx="260" cy="262" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="304" cy="281" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="358" cy="300" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="422" cy="264" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="290" cy="283" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="374" cy="302" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="262" cy="266" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="366" cy="285" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="274" cy="304" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="398" cy="268" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="326" cy="287" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="264" cy="306" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="418" cy="270" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="376" cy="289" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="344" cy="308" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="322" cy="272" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="310" cy="291" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="308" cy="310" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="316" cy="274" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="334" cy="293" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<rect x="478" y="249" width="38" height="80" fill="#ff4f1f" stroke="none" stroke-width="2"/>
+<path d="M478 258l10 5 11 -8 9 5 8 -2" fill="none" stroke="#0d0d0d" stroke-linejoin="round" stroke-width="4"/>
+<path d="M478 273l10 5 11 -8 9 5 8 -2" fill="none" stroke="#0d0d0d" stroke-linejoin="round" stroke-width="4"/>
+<path d="M478 288l10 5 11 -8 9 5 8 -2" fill="none" stroke="#0d0d0d" stroke-linejoin="round" stroke-width="4"/>
+<path d="M478 303l10 5 11 -8 9 5 8 -2" fill="none" stroke="#0d0d0d" stroke-linejoin="round" stroke-width="4"/>
+<path d="M478 318l10 5 11 -8 9 5 8 -2" fill="none" stroke="#0d0d0d" stroke-linejoin="round" stroke-width="4"/>
+<rect x="150" y="282" width="76" height="14" fill="#494944" stroke="#bebdb5" stroke-width="2"/>
+<rect x="538" y="282" width="335" height="14" fill="#494944" stroke="#bebdb5" stroke-width="2"/>
+<rect x="226" y="249" width="22" height="80" fill="#eeede8" stroke="none" stroke-width="2"/>
+<rect x="516" y="249" width="22" height="80" fill="#eeede8" stroke="none" stroke-width="2"/>
+<path d="M42 368L855 368" fill="none" stroke="#494944" stroke-width="1"/>
+<text x="42" y="439" text-anchor="start" fill="#ff754e" font-weight="700" font-size="28" font-family="Menlo, Consolas, monospace">02</text>
+<text x="42" y="475" text-anchor="start" fill="#eeede8" font-weight="650" font-size="25" >传递中</text>
+<rect x="171" y="385" width="686" height="17" fill="url(#insulation)" stroke="#bebdb5" stroke-width="2"/>
+<rect x="171" y="484" width="686" height="17" fill="url(#insulation)" stroke="#bebdb5" stroke-width="2"/>
+<rect x="363" y="403" width="115" height="80" fill="#37231d" stroke="none" stroke-width="2"/>
+<circle cx="375" cy="416" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="419" cy="435" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="382" cy="454" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="446" cy="418" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="429" cy="437" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="422" cy="456" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="425" cy="420" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="438" cy="439" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="461" cy="458" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="403" cy="422" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<rect x="516" y="403" width="138" height="80" fill="#37231d" stroke="none" stroke-width="2"/>
+<circle cx="528" cy="416" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="572" cy="435" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="626" cy="454" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="576" cy="418" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="536" cy="437" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="620" cy="456" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="600" cy="420" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="590" cy="439" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="590" cy="458" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="600" cy="422" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<rect x="478" y="403" width="38" height="80" fill="#ff4f1f" stroke="none" stroke-width="2"/>
+<path d="M478 412l10 5 11 -8 9 5 8 -2" fill="none" stroke="#0d0d0d" stroke-linejoin="round" stroke-width="4"/>
+<path d="M478 427l10 5 11 -8 9 5 8 -2" fill="none" stroke="#0d0d0d" stroke-linejoin="round" stroke-width="4"/>
+<path d="M478 442l10 5 11 -8 9 5 8 -2" fill="none" stroke="#0d0d0d" stroke-linejoin="round" stroke-width="4"/>
+<path d="M478 457l10 5 11 -8 9 5 8 -2" fill="none" stroke="#0d0d0d" stroke-linejoin="round" stroke-width="4"/>
+<path d="M478 472l10 5 11 -8 9 5 8 -2" fill="none" stroke="#0d0d0d" stroke-linejoin="round" stroke-width="4"/>
+<rect x="150" y="436" width="191" height="14" fill="#494944" stroke="#bebdb5" stroke-width="2"/>
+<rect x="676" y="436" width="197" height="14" fill="#494944" stroke="#bebdb5" stroke-width="2"/>
+<rect x="341" y="403" width="22" height="80" fill="#eeede8" stroke="none" stroke-width="2"/>
+<rect x="654" y="403" width="22" height="80" fill="#eeede8" stroke="none" stroke-width="2"/>
+<path d="M421 443H559" fill="none" stroke="#0d0d0d" stroke-linejoin="round" stroke-width="11"/>
+<path d="M421 443H559" fill="none" stroke="#eeede8" stroke-linejoin="round" stroke-width="5"/>
+<path d="M568 443L547 430V456Z" fill="#eeede8" stroke="#eeede8" stroke-linejoin="round" stroke-width="1"/>
+<path d="M42 522L855 522" fill="none" stroke="#494944" stroke-width="1"/>
+<text x="42" y="593" text-anchor="start" fill="#ff754e" font-weight="700" font-size="28" font-family="Menlo, Consolas, monospace">03</text>
+<text x="42" y="629" text-anchor="start" fill="#eeede8" font-weight="650" font-size="25" >末态</text>
+<rect x="171" y="539" width="686" height="17" fill="url(#insulation)" stroke="#bebdb5" stroke-width="2"/>
+<rect x="171" y="638" width="686" height="17" fill="url(#insulation)" stroke="#bebdb5" stroke-width="2"/>
+<rect x="516" y="557" width="276" height="80" fill="#37231d" stroke="none" stroke-width="2"/>
+<circle cx="528" cy="570" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="572" cy="589" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="626" cy="608" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="690" cy="572" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="764" cy="591" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="596" cy="610" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="690" cy="574" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="542" cy="593" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="656" cy="612" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="528" cy="576" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="662" cy="595" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="554" cy="614" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="708" cy="578" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="620" cy="597" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="542" cy="616" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="726" cy="580" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="668" cy="599" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="620" cy="618" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="582" cy="582" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<circle cx="554" cy="601" r="3.5" fill="#ff754e" stroke="none" stroke-width="0"/>
+<rect x="478" y="557" width="38" height="80" fill="#ff4f1f" stroke="none" stroke-width="2"/>
+<path d="M478 566l10 5 11 -8 9 5 8 -2" fill="none" stroke="#0d0d0d" stroke-linejoin="round" stroke-width="4"/>
+<path d="M478 581l10 5 11 -8 9 5 8 -2" fill="none" stroke="#0d0d0d" stroke-linejoin="round" stroke-width="4"/>
+<path d="M478 596l10 5 11 -8 9 5 8 -2" fill="none" stroke="#0d0d0d" stroke-linejoin="round" stroke-width="4"/>
+<path d="M478 611l10 5 11 -8 9 5 8 -2" fill="none" stroke="#0d0d0d" stroke-linejoin="round" stroke-width="4"/>
+<path d="M478 626l10 5 11 -8 9 5 8 -2" fill="none" stroke="#0d0d0d" stroke-linejoin="round" stroke-width="4"/>
+<rect x="150" y="590" width="306" height="14" fill="#494944" stroke="#bebdb5" stroke-width="2"/>
+<rect x="814" y="590" width="59" height="14" fill="#494944" stroke="#bebdb5" stroke-width="2"/>
+<rect x="456" y="557" width="22" height="80" fill="#eeede8" stroke="none" stroke-width="2"/>
+<rect x="792" y="557" width="22" height="80" fill="#eeede8" stroke="none" stroke-width="2"/>
+<text x="929" y="213" text-anchor="start" fill="#bebdb5" font-weight="500" font-size="26" >左端推入气体</text>
+<text x="929" y="266" text-anchor="start" fill="#eeede8" font-weight="650" font-size="35" >W₁ = +p₁V₁</text>
+<path d="M929 296L1236 296" fill="none" stroke="#494944" stroke-width="1"/>
+<text x="929" y="347" text-anchor="start" fill="#bebdb5" font-weight="500" font-size="26" >右端气体做功</text>
+<text x="929" y="400" text-anchor="start" fill="#eeede8" font-weight="650" font-size="35" >W₂ = −p₂V₂</text>
+<path d="M929 430L1236 430" fill="none" stroke="#494944" stroke-width="1"/>
+<text x="929" y="481" text-anchor="start" fill="#bebdb5" font-weight="500" font-size="26" >绝热，只有边界功</text>
+<text x="929" y="534" text-anchor="start" fill="#eeede8" font-weight="650" font-size="35" >ΔU = W₁ + W₂</text>
+<path d="M929 564L1236 564" fill="none" stroke="#494944" stroke-width="1"/>
+<rect x="929" y="591" width="307" height="76" fill="#ff4f1f" stroke="none" stroke-width="2"/>
+<text x="1082" y="642" text-anchor="middle" fill="#0d0d0d" font-weight="800" font-size="41" >H₁ = H₂</text>
+<path d="M42 708L1238 708" fill="none" stroke="#494944" stroke-width="2"/>
+<rect x="43" y="743" width="12" height="12" fill="#ff4f1f" stroke="none" stroke-width="2"/>
+<text x="74" y="759" text-anchor="start" fill="#eeede8" font-weight="600" font-size="23" >约定外界对气体做功为正。忽略整体动能与势能变化。</text>
+<text x="1235" y="759" text-anchor="end" fill="#bebdb5" font-weight="500" font-size="22" >p₁ &gt; p₂　 /　 Q = 0</text>
+</svg>

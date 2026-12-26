@@ -1,0 +1,821 @@
+[
+  {
+    "chapter": 0,
+    "title": "绪论",
+    "volume": "upper",
+    "english": "INTRODUCTION",
+    "figure": "水分子的键角",
+    "sections": [
+      {
+        "id": "0.1",
+        "title": "物理化学——一门无处不在的学科",
+        "page": 1,
+        "star": false
+      },
+      {
+        "id": "0.2",
+        "title": "学习物理化学的要求及方法",
+        "page": 2,
+        "star": false
+      },
+      {
+        "id": "0.3",
+        "title": "物理量的表示及运算",
+        "page": 3,
+        "star": false
+      }
+    ]
+  },
+  {
+    "chapter": 1,
+    "title": "气体的 pVT 关系",
+    "volume": "upper",
+    "english": "GAS BEHAVIOR",
+    "figure": "理想气体的等温线",
+    "sections": [
+      {
+        "id": "1.1",
+        "title": "理想气体状态方程",
+        "page": 6,
+        "star": false
+      },
+      {
+        "id": "1.2",
+        "title": "理想气体混合物",
+        "page": 12,
+        "star": false
+      },
+      {
+        "id": "1.3",
+        "title": "真实气体的液化及临界参数",
+        "page": 15,
+        "star": false
+      },
+      {
+        "id": "1.4",
+        "title": "真实气体状态方程",
+        "page": 18,
+        "star": false
+      },
+      {
+        "id": "1.5",
+        "title": "对应状态原理及普遍化压缩因子图",
+        "page": 23,
+        "star": false
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "title": "热力学第一定律",
+    "volume": "upper",
+    "english": "THERMODYNAMICS",
+    "figure": "气体吸热与膨胀做功",
+    "sections": [
+      {
+        "id": "2.1",
+        "title": "基本概念及术语",
+        "page": 32,
+        "star": false
+      },
+      {
+        "id": "2.2",
+        "title": "热力学第一定律",
+        "page": 37,
+        "star": false
+      },
+      {
+        "id": "2.3",
+        "title": "恒容热、恒压热及焓",
+        "page": 39,
+        "star": false
+      },
+      {
+        "id": "2.4",
+        "title": "摩尔热容",
+        "page": 41,
+        "star": false
+      },
+      {
+        "id": "2.5",
+        "title": "相变焓",
+        "page": 49,
+        "star": false
+      },
+      {
+        "id": "2.6",
+        "title": "溶解焓、稀释焓与混合焓",
+        "page": 53,
+        "star": true
+      },
+      {
+        "id": "2.7",
+        "title": "化学反应焓",
+        "page": 57,
+        "star": false
+      },
+      {
+        "id": "2.8",
+        "title": "标准摩尔反应焓的计算",
+        "page": 61,
+        "star": false
+      },
+      {
+        "id": "2.9",
+        "title": "离子的标准摩尔生成焓",
+        "page": 69,
+        "star": true
+      },
+      {
+        "id": "2.10",
+        "title": "可逆过程与可逆体积功",
+        "page": 71,
+        "star": false
+      },
+      {
+        "id": "2.11",
+        "title": "节流膨胀与焦耳–汤姆孙实验",
+        "page": 77,
+        "star": false
+      },
+      {
+        "id": "2.12",
+        "title": "稳流过程热力学第一定律及其应用",
+        "page": 80,
+        "star": true
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "title": "热力学第二定律",
+    "volume": "upper",
+    "english": "THERMODYNAMICS",
+    "figure": "热机与高低温热源",
+    "sections": [
+      {
+        "id": "3.1",
+        "title": "热力学第二定律",
+        "page": 92,
+        "star": false
+      },
+      {
+        "id": "3.2",
+        "title": "卡诺循环与卡诺定理",
+        "page": 95,
+        "star": false
+      },
+      {
+        "id": "3.3",
+        "title": "熵与克劳修斯不等式",
+        "page": 98,
+        "star": false
+      },
+      {
+        "id": "3.4",
+        "title": "熵变的计算",
+        "page": 103,
+        "star": false
+      },
+      {
+        "id": "3.5",
+        "title": "热力学第三定律及化学变化熵变的计算",
+        "page": 111,
+        "star": false
+      },
+      {
+        "id": "3.6",
+        "title": "亥姆霍兹函数和吉布斯函数",
+        "page": 116,
+        "star": false
+      },
+      {
+        "id": "3.7",
+        "title": "热力学基本方程及麦克斯韦关系式",
+        "page": 121,
+        "star": false
+      },
+      {
+        "id": "3.8",
+        "title": "克拉佩龙方程",
+        "page": 131,
+        "star": false
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "title": "多组分系统热力学",
+    "volume": "upper",
+    "english": "THERMODYNAMICS",
+    "figure": "二元混合物",
+    "sections": [
+      {
+        "id": "4.1",
+        "title": "偏摩尔量",
+        "page": 148,
+        "star": false
+      },
+      {
+        "id": "4.2",
+        "title": "化学势",
+        "page": 152,
+        "star": false
+      },
+      {
+        "id": "4.3",
+        "title": "气体组分的化学势",
+        "page": 156,
+        "star": false
+      },
+      {
+        "id": "4.4",
+        "title": "逸度及逸度因子",
+        "page": 159,
+        "star": false
+      },
+      {
+        "id": "4.5",
+        "title": "拉乌尔定律和亨利定律",
+        "page": 162,
+        "star": false
+      },
+      {
+        "id": "4.6",
+        "title": "理想液态混合物",
+        "page": 166,
+        "star": false
+      },
+      {
+        "id": "4.7",
+        "title": "理想稀溶液",
+        "page": 170,
+        "star": false
+      },
+      {
+        "id": "4.8",
+        "title": "活度及活度因子",
+        "page": 173,
+        "star": false
+      },
+      {
+        "id": "4.9",
+        "title": "稀溶液的依数性",
+        "page": 179,
+        "star": false
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "title": "化学平衡",
+    "volume": "upper",
+    "english": "CHEMICAL EQUILIBRIUM",
+    "figure": "平衡时的正逆反应速率",
+    "sections": [
+      {
+        "id": "5.1",
+        "title": "化学反应的方向及平衡条件",
+        "page": 192,
+        "star": false
+      },
+      {
+        "id": "5.2",
+        "title": "理想气体反应的等温方程及标准平衡常数",
+        "page": 194,
+        "star": false
+      },
+      {
+        "id": "5.3",
+        "title": "平衡常数及平衡组成的计算",
+        "page": 198,
+        "star": false
+      },
+      {
+        "id": "5.4",
+        "title": "温度对标准平衡常数的影响",
+        "page": 203,
+        "star": false
+      },
+      {
+        "id": "5.5",
+        "title": "其他因素对理想气体反应平衡移动的影响",
+        "page": 207,
+        "star": false
+      },
+      {
+        "id": "5.6",
+        "title": "同时反应平衡组成的计算",
+        "page": 210,
+        "star": true
+      },
+      {
+        "id": "5.7",
+        "title": "真实气体反应的化学平衡",
+        "page": 212,
+        "star": false
+      },
+      {
+        "id": "5.8",
+        "title": "混合物和溶液中的化学平衡",
+        "page": 214,
+        "star": false
+      }
+    ]
+  },
+  {
+    "chapter": 6,
+    "title": "相平衡",
+    "volume": "upper",
+    "english": "PHASE EQUILIBRIUM",
+    "figure": "恒压气液平衡相图",
+    "sections": [
+      {
+        "id": "6.1",
+        "title": "相律",
+        "page": 225,
+        "star": false
+      },
+      {
+        "id": "6.2",
+        "title": "单组分系统相图",
+        "page": 229,
+        "star": false
+      },
+      {
+        "id": "6.3",
+        "title": "二组分系统理想液态混合物的气–液平衡相图",
+        "page": 233,
+        "star": false
+      },
+      {
+        "id": "6.4",
+        "title": "二组分真实液态混合物的气–液平衡相图",
+        "page": 238,
+        "star": false
+      },
+      {
+        "id": "6.5",
+        "title": "精馏原理",
+        "page": 243,
+        "star": true
+      },
+      {
+        "id": "6.6",
+        "title": "二组分液态部分互溶及完全不互溶系统的气–液平衡相图",
+        "page": 244,
+        "star": false
+      },
+      {
+        "id": "6.7",
+        "title": "二组分固态不互溶系统液–固平衡相图",
+        "page": 249,
+        "star": false
+      },
+      {
+        "id": "6.8",
+        "title": "生成化合物的二组分凝聚系统相图",
+        "page": 255,
+        "star": false
+      },
+      {
+        "id": "6.9",
+        "title": "二组分固态互溶系统液–固平衡相图",
+        "page": 257,
+        "star": false
+      },
+      {
+        "id": "6.10",
+        "title": "三组分系统液–液平衡相图",
+        "page": 261,
+        "star": false
+      },
+      {
+        "id": "6.11",
+        "title": "二级相变简介",
+        "page": 264,
+        "star": true
+      }
+    ]
+  },
+  {
+    "chapter": 7,
+    "title": "电化学",
+    "volume": "lower",
+    "english": "ELECTROCHEMISTRY",
+    "figure": "锌铜原电池与盐桥",
+    "sections": [
+      {
+        "id": "7.1",
+        "title": "电极过程、电解质溶液及法拉第定律",
+        "page": 291,
+        "star": false
+      },
+      {
+        "id": "7.2",
+        "title": "离子的迁移数",
+        "page": 295,
+        "star": false
+      },
+      {
+        "id": "7.3",
+        "title": "电导、电导率和摩尔电导率",
+        "page": 299,
+        "star": false
+      },
+      {
+        "id": "7.4",
+        "title": "电解质溶液的活度、活度因子及德拜–休克尔极限公式",
+        "page": 306,
+        "star": false
+      },
+      {
+        "id": "7.5",
+        "title": "可逆电池及其电动势的测定",
+        "page": 313,
+        "star": false
+      },
+      {
+        "id": "7.6",
+        "title": "原电池热力学",
+        "page": 317,
+        "star": false
+      },
+      {
+        "id": "7.7",
+        "title": "电极电势和液体接界电势",
+        "page": 321,
+        "star": false
+      },
+      {
+        "id": "7.8",
+        "title": "电极的种类",
+        "page": 329,
+        "star": false
+      },
+      {
+        "id": "7.9",
+        "title": "原电池的设计",
+        "page": 335,
+        "star": false
+      },
+      {
+        "id": "7.10",
+        "title": "分解电压",
+        "page": 342,
+        "star": false
+      },
+      {
+        "id": "7.11",
+        "title": "极化作用",
+        "page": 344,
+        "star": false
+      },
+      {
+        "id": "7.12",
+        "title": "电解时的电极反应",
+        "page": 347,
+        "star": false
+      }
+    ]
+  },
+  {
+    "chapter": 8,
+    "title": "量子力学基础",
+    "volume": "lower",
+    "english": "QUANTUM MECHANICS",
+    "figure": "一维势阱中的驻波",
+    "sections": [
+      {
+        "id": "8.1",
+        "title": "量子力学的基本假设",
+        "page": 357,
+        "star": false
+      },
+      {
+        "id": "8.2",
+        "title": "势箱中粒子的薛定谔方程求解",
+        "page": 365,
+        "star": false
+      },
+      {
+        "id": "8.3",
+        "title": "一维谐振子",
+        "page": 371,
+        "star": false
+      },
+      {
+        "id": "8.4",
+        "title": "二体刚性转子",
+        "page": 374,
+        "star": false
+      },
+      {
+        "id": "8.5",
+        "title": "氢原子及多电子原子的结构",
+        "page": 377,
+        "star": false
+      },
+      {
+        "id": "8.6",
+        "title": "分子轨道理论简介",
+        "page": 388,
+        "star": false
+      },
+      {
+        "id": "8.7",
+        "title": "分子光谱简介",
+        "page": 396,
+        "star": false
+      }
+    ]
+  },
+  {
+    "chapter": 9,
+    "title": "统计热力学初步",
+    "volume": "lower",
+    "english": "STATISTICAL THERMODYNAMICS",
+    "figure": "粒子在各能级的分布",
+    "sections": [
+      {
+        "id": "9.1",
+        "title": "粒子各种运动形式的能级及能级的简并度",
+        "page": 403,
+        "star": false
+      },
+      {
+        "id": "9.2",
+        "title": "能级分布的微态数及系统的总微态数",
+        "page": 406,
+        "star": false
+      },
+      {
+        "id": "9.3",
+        "title": "最概然分布与平衡分布",
+        "page": 411,
+        "star": false
+      },
+      {
+        "id": "9.4",
+        "title": "玻耳兹曼分布及配分函数",
+        "page": 415,
+        "star": false
+      },
+      {
+        "id": "9.5",
+        "title": "粒子配分函数的计算",
+        "page": 420,
+        "star": false
+      },
+      {
+        "id": "9.6",
+        "title": "系统的热力学能与配分函数的关系",
+        "page": 430,
+        "star": false
+      },
+      {
+        "id": "9.7",
+        "title": "系统的熵与配分函数的关系",
+        "page": 435,
+        "star": false
+      },
+      {
+        "id": "9.8",
+        "title": "其他热力学性质与配分函数的关系",
+        "page": 444,
+        "star": false
+      },
+      {
+        "id": "9.9",
+        "title": "理想气体反应标准平衡常数的统计热力学计算",
+        "page": 448,
+        "star": false
+      },
+      {
+        "id": "9.10",
+        "title": "系综理论简介",
+        "page": 455,
+        "star": false
+      }
+    ]
+  },
+  {
+    "chapter": 10,
+    "title": "界面现象",
+    "volume": "lower",
+    "english": "SURFACE CHEMISTRY",
+    "figure": "液滴与接触角",
+    "sections": [
+      {
+        "id": "10.1",
+        "title": "界面张力",
+        "page": 465,
+        "star": false
+      },
+      {
+        "id": "10.2",
+        "title": "弯曲液面的附加压力及其后果",
+        "page": 470,
+        "star": false
+      },
+      {
+        "id": "10.3",
+        "title": "固体表面",
+        "page": 477,
+        "star": false
+      },
+      {
+        "id": "10.4",
+        "title": "固–液界面",
+        "page": 486,
+        "star": false
+      },
+      {
+        "id": "10.5",
+        "title": "溶液表面",
+        "page": 491,
+        "star": false
+      }
+    ]
+  },
+  {
+    "chapter": 11,
+    "title": "化学动力学",
+    "volume": "lower",
+    "english": "CHEMICAL KINETICS",
+    "figure": "催化剂与反应能垒",
+    "sections": [
+      {
+        "id": "11.1",
+        "title": "化学反应的反应速率及速率方程",
+        "page": 507,
+        "star": false
+      },
+      {
+        "id": "11.2",
+        "title": "速率方程的积分形式",
+        "page": 515,
+        "star": false
+      },
+      {
+        "id": "11.3",
+        "title": "速率方程的确定",
+        "page": 523,
+        "star": false
+      },
+      {
+        "id": "11.4",
+        "title": "温度对反应速率的影响，活化能",
+        "page": 528,
+        "star": false
+      },
+      {
+        "id": "11.5",
+        "title": "典型复合反应",
+        "page": 533,
+        "star": false
+      },
+      {
+        "id": "11.6",
+        "title": "复合反应速率的近似处理",
+        "page": 541,
+        "star": false
+      },
+      {
+        "id": "11.7",
+        "title": "链反应",
+        "page": 548,
+        "star": false
+      },
+      {
+        "id": "11.8",
+        "title": "气体反应的碰撞理论",
+        "page": 554,
+        "star": false
+      },
+      {
+        "id": "11.9",
+        "title": "势能面与过渡状态理论",
+        "page": 558,
+        "star": true
+      },
+      {
+        "id": "11.10",
+        "title": "溶液中的反应",
+        "page": 565,
+        "star": false
+      },
+      {
+        "id": "11.11",
+        "title": "多相反应",
+        "page": 569,
+        "star": false
+      },
+      {
+        "id": "11.12",
+        "title": "光化学",
+        "page": 572,
+        "star": false
+      },
+      {
+        "id": "11.13",
+        "title": "催化作用的通性",
+        "page": 579,
+        "star": false
+      },
+      {
+        "id": "11.14",
+        "title": "单相催化反应",
+        "page": 583,
+        "star": false
+      },
+      {
+        "id": "11.15",
+        "title": "多相催化反应",
+        "page": 589,
+        "star": false
+      },
+      {
+        "id": "11.16",
+        "title": "分子动态学",
+        "page": 596,
+        "star": true
+      }
+    ]
+  },
+  {
+    "chapter": 12,
+    "title": "胶体化学",
+    "volume": "lower",
+    "english": "COLLOID CHEMISTRY",
+    "figure": "球形胶束与反离子",
+    "sections": [
+      {
+        "id": "12.1",
+        "title": "溶胶的制备",
+        "page": 612,
+        "star": false
+      },
+      {
+        "id": "12.2",
+        "title": "溶胶的光学性质",
+        "page": 614,
+        "star": false
+      },
+      {
+        "id": "12.3",
+        "title": "溶胶的动力学性质",
+        "page": 617,
+        "star": false
+      },
+      {
+        "id": "12.4",
+        "title": "溶胶的电学性质",
+        "page": 621,
+        "star": false
+      },
+      {
+        "id": "12.5",
+        "title": "溶胶的稳定与聚沉",
+        "page": 626,
+        "star": false
+      },
+      {
+        "id": "12.6",
+        "title": "乳状液",
+        "page": 631,
+        "star": false
+      },
+      {
+        "id": "12.7",
+        "title": "泡沫",
+        "page": 635,
+        "star": false
+      },
+      {
+        "id": "12.8",
+        "title": "悬浮液",
+        "page": 636,
+        "star": false
+      },
+      {
+        "id": "12.9",
+        "title": "气溶胶",
+        "page": 638,
+        "star": false
+      },
+      {
+        "id": "12.10",
+        "title": "高分子化合物的渗透压和黏度",
+        "page": 641,
+        "star": false
+      },
+      {
+        "id": "12.11",
+        "title": "高分子溶液的盐析、胶凝作用与凝胶的溶胀",
+        "page": 647,
+        "star": true
+      }
+    ]
+  }
+]

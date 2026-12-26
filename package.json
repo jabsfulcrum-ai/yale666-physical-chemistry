@@ -1,0 +1,35 @@
+{
+  "name": "yale666-v2",
+  "version": "2.0.0",
+  "description": "Interactive physical chemistry in two volumes with three-dimensional laboratory models.",
+  "scripts": {
+    "start": "npm run build && node tools/start.mjs",
+    "build": "node tools/build.mjs",
+    "pack:model": "node tools/pack.mjs",
+    "test": "npm run build && node tools/verify.mjs",
+    "test:browser": "npm run build && node tools/smoke.mjs",
+    "docs": "node tools/lessons.mjs"
+  },
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@gltf-transform/core": "^4.2.1",
+    "@gltf-transform/extensions": "^4.2.1",
+    "@gltf-transform/functions": "^4.2.1",
+    "esbuild": "^0.25.11",
+    "meshoptimizer": "^0.24.0",
+    "three": "^0.180.0"
+  },
+  "private": true,
+  "devDependencies": {
+    "playwright": "^1.66.1",
+    "sharp": "^0.35.6"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jabsfulcrum-ai/yale666-physical-chemistry.git"
+  }
+}

@@ -1,0 +1,783 @@
+/*Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Digitized data copyright (c) 2010 Google Corporation.
+Copyright (c) 2012 Red Hat, Inc.
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+*/
+@font-face{font-family:JT;src:url(assets/JTText-100-normal.39a6ba51fb7120e5.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:Mono;src:url(assets/JTMono-500-normal.99b42777ec55b62b.woff2) format("woff2");font-weight:500 900;font-style:normal;font-display:swap}
+:where(.pc-directory) *{box-sizing:border-box}
+.pc-directory{--paper:#efeee8;--ink:#080809;--orange:#ff4918;--line:#373738;--muted:#aaa9a3;--font:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;--mono:Mono,"SFMono-Regular",Consolas,monospace;--sx:6.35vw;--sy:9.1dvh;--pad:clamp(18px,2.1vw,54px);--title:clamp(25px,min(2.52vw,4.5dvh),60px);--small:clamp(13px,1.03vw,20px);--med:clamp(15px,1.25vw,26px);color-scheme:dark}
+.pc-directory{margin:0;color:var(--paper);background:#050506;font:500 var(--med)/1.4 var(--font);-webkit-font-smoothing:antialiased}
+:where(.pc-directory) button,:where(.pc-directory) input,:where(.pc-directory) a{font:inherit;color:inherit;text-decoration:none}
+:where(.pc-directory) button,:where(.pc-directory) input{border:0;background:none;border-radius:0;padding:0}
+:where(.pc-directory) button,:where(.pc-directory) a{cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+:where(.pc-directory) button:focus-visible,:where(.pc-directory) a:focus-visible{outline:2px solid var(--paper);outline-offset:-3px}
+:where(.pc-directory) button:disabled{opacity:.4;cursor:default}
+:where(.pc-directory) button:active:not(:disabled){opacity:.8}
+:where(.pc-directory) [hidden]{display:none!important}
+:where(.pc-directory) button svg,:where(.pc-directory) #finder svg,:where(.pc-directory) .view-label svg,:where(.pc-directory) .go svg{width:1.36em;height:1.36em;fill:none;stroke:currentColor;stroke-width:1.9}
+:where(.pc-directory) h1,:where(.pc-directory) b,:where(.pc-directory) strong{margin:0;font-family:JT,var(--font);font-weight:850}:where(.pc-directory) em{font-style:normal}
+:where(.pc-directory) #room{display:flex;width:100%;height:100dvh;min-height:500px;isolation:isolate;position:relative;overflow:hidden}
+:where(.pc-directory) #architecture,:where(.pc-directory) .panel,:where(.pc-directory) #ticks,:where(.pc-directory) .panel svg{position:absolute;inset:0;pointer-events:none}
+:where(.pc-directory) #architecture{z-index:-1;overflow:hidden}
+:where(.pc-directory) .panel{width:100%;height:var(--sy);background:var(--orange);transform-origin:0 0;color:#060606}
+:where(.pc-directory) .panel svg,:where(.pc-directory) #ticks{width:100%;height:100%;overflow:visible}
+:where(.pc-directory) .floor{top:auto;background:var(--paper);transform-origin:0 100%}
+:where(.pc-directory) .panel text{font:1000 112px "Arial Black","Helvetica Neue",Arial,sans-serif;stroke:currentColor;fill:currentColor;stroke-linejoin:miter;letter-spacing:2px;transform:skewX(-9deg) translateX(8px)}
+:where(.pc-directory) #desk{position:absolute;inset:var(--sy) var(--sx);display:grid;grid-template-rows:clamp(64px,10.3dvh,128px) 1fr clamp(46px,7.65dvh,90px);background:var(--ink);border:1px solid #484848;box-shadow:0 0 0 3px #050505;min-height:0}
+:where(.pc-directory) .mast,:where(.pc-directory) footer,:where(.pc-directory) #brand,:where(.pc-directory) #volumes,:where(.pc-directory) .tools,:where(.pc-directory) .tools button,:where(.pc-directory) .caption,:where(.pc-directory) .steps,:where(.pc-directory) .view-label,:where(.pc-directory) .view-label>div,:where(.pc-directory) #heading,:where(.pc-directory) #finder,:where(.pc-directory) #all,:where(.pc-directory) .keys,:where(.pc-directory) .keys span,:where(.pc-directory) .row,:where(.pc-directory) .chapter-count,:where(.pc-directory) .go,:where(.pc-directory) #back,:where(.pc-directory) #closeSearch{display:flex;align-items:center}
+:where(.pc-directory) .mast,:where(.pc-directory) footer,:where(.pc-directory) .caption,:where(.pc-directory) .view-label,:where(.pc-directory) #heading{justify-content:space-between}
+:where(.pc-directory) .mast,:where(.pc-directory) footer{padding:0 var(--pad);position:relative}
+:where(.pc-directory) .mast{border-bottom:1px solid #666664}
+:where(.pc-directory) #brand{gap:clamp(7px,.75vw,17px);letter-spacing:-.045em;white-space:nowrap}
+:where(.pc-directory) #brand b{font-size:clamp(23px,2.08vw,46px);line-height:1.2;letter-spacing:.005em}
+:where(.pc-directory) .mark{width:.83em;height:.85em;font-size:clamp(24px,2.08vw,46px);margin-left:.14em;background:linear-gradient(90deg,var(--orange) 0 42%,transparent 42% 58%,var(--orange) 58%);transform:skewX(-17deg)}
+:where(.pc-directory) #brand span{color:#aeada9;font-weight:550;font-size:var(--small);margin:4px 0 0 3px;letter-spacing:.05em}
+:where(.pc-directory) #volumes{height:100%;position:absolute;inset:0 auto auto 50%;transform:translateX(-50%);gap:clamp(16px,2.7vw,54px)}
+:where(.pc-directory) #volumes button{height:100%;position:relative;font-weight:650;white-space:nowrap;padding:0 .25em;color:#bcbcb6}
+:where(.pc-directory) #volumes button:after{content:"";height:3px;background:var(--orange);position:absolute;inset:auto 0 -1px;transform:scaleX(0);transition:.18s}
+:where(.pc-directory) #volumes button[aria-pressed=true]:after{transform:scaleX(1)}
+:where(.pc-directory) #volumes button[aria-pressed=true],:where(.pc-directory) #volumes button:hover,:where(.pc-directory) .tools button:hover,:where(.pc-directory) #all:hover b,:where(.pc-directory) #back:hover,:where(.pc-directory) #closeSearch:hover{color:var(--orange)}
+:where(.pc-directory) .tools{gap:clamp(12px,1.6vw,42px)}
+:where(.pc-directory) .tools button{gap:.56em;font-size:clamp(14px,1.17vw,22px);font-weight:580;min-height:36px}
+:where(.pc-directory) #fullButton{position:relative;padding-left:clamp(12px,1.5vw,32px)}
+:where(.pc-directory) #fullButton:before{content:"";position:absolute;left:0;height:1.25em;width:1px;background:var(--line)}
+:where(.pc-directory) #fullButton svg{width:1.42em;height:1.42em}
+:where(.pc-directory) kbd{font:500 clamp(12px,.96vw,18px)/1 var(--mono);display:inline-grid;place-items:center;height:1.7em;min-width:1.7em;padding:0 .32em;color:#d2d2cb;border:1px solid #515150;border-radius:3px;background:#101010}
+:where(.pc-directory) #bodygrid{display:grid;grid-template-columns:42% 58%;min-height:0}
+:where(.pc-directory) .preview,:where(.pc-directory) .index{min-width:0;min-height:0;position:relative}
+:where(.pc-directory) .preview{display:grid;grid-template-rows:auto 1fr auto;background-color:#0c0d0e;background-image:radial-gradient(#8d8f971f .8px,transparent 1px),radial-gradient(ellipse at 50% 47%,#191b1d,#0a0a0b 71%);background-size:14px 14px,100% 100%;border-right:1px solid var(--line);overflow:hidden}
+:where(.pc-directory) .view-label,:where(.pc-directory) .caption{padding:0 var(--pad);z-index:1}
+:where(.pc-directory) .view-label{padding-top:clamp(14px,2.9dvh,38px);font-size:var(--small);color:#c4c4be;letter-spacing:.045em}
+:where(.pc-directory) .view-label>div{gap:.62em}
+:where(.pc-directory) .view-label svg{color:var(--orange);stroke-width:1.7}
+:where(.pc-directory) #count{font:500 var(--med)/1 var(--mono);gap:.37em;letter-spacing:0}
+:where(.pc-directory) #count span:first-child{color:var(--orange)}
+:where(.pc-directory) #count i{font-style:normal;color:#777}
+:where(.pc-directory) #stage{position:relative;margin:1.8dvh 1.5vw;min-height:0;display:grid;place-items:center}
+:where(.pc-directory) #art,:where(.pc-directory) .guides,:where(.pc-directory) .dial{position:absolute;inset:0;pointer-events:none}
+:where(.pc-directory) .guides{height:91%;width:97%;margin:auto}
+:where(.pc-directory) .dial{width:100%;height:103%;margin:auto;opacity:.92}
+:where(.pc-directory) #art{display:grid;place-items:center}
+:where(.pc-directory) #art a,:where(.pc-directory) #art .engraving{position:absolute;display:grid;place-items:center;inset:0;pointer-events:auto}
+:where(.pc-directory) #art a:focus-visible{outline-offset:0}
+:where(.pc-directory) #art img{object-fit:contain;width:100%;height:100%;position:absolute;filter:drop-shadow(0 16px 15px #000b);transition:transform .26s}
+:where(.pc-directory) #art a:hover img{transform:scale(1.04)}
+:where(.pc-directory) #art .engraving svg{width:95%;height:94%;position:absolute;overflow:visible}
+:where(.pc-directory) #stage .dial,:where(.pc-directory) #stage .guides{transition:opacity .18s}
+:where(.pc-directory) #stage.book .dial{opacity:.5}
+:where(.pc-directory) #stage.book .guides{opacity:.48}
+:where(.pc-directory) #plate{min-width:0;display:grid;gap:.35em}
+:where(.pc-directory) #plate b{font-size:clamp(19px,1.75vw,36px);line-height:1.25;letter-spacing:.012em}
+:where(.pc-directory) #plate small{font:500 clamp(12px,.96vw,18px)/1.3 var(--mono);color:var(--muted);letter-spacing:.045em}
+:where(.pc-directory) .caption{padding-bottom:clamp(16px,3dvh,43px);gap:9px}
+:where(.pc-directory) .steps{flex:none;gap:6px}
+:where(.pc-directory) .steps button{border:1px solid #48494b;display:grid;place-items:center;width:clamp(32px,2.99vw,55px);aspect-ratio:1;background:#0e0e0f}
+:where(.pc-directory) .steps button:hover:not(:disabled){background:var(--paper);color:#111}
+:where(.pc-directory) .steps svg{width:1.1em;height:1.1em;stroke-width:2}
+@keyframes pc-arrive{from{opacity:.18;transform:translateY(6px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes pc-fade{from{opacity:.15;transform:translateY(4px)}to{opacity:1;transform:none}}
+:where(.pc-directory) #art>*{animation:pc-arrive .24s cubic-bezier(.2,.72,.27,1) both}
+:where(.pc-directory) #plate>*{animation:pc-fade .18s ease-out}
+:where(.pc-directory) .index{display:grid;grid-template-rows:auto minmax(0,1fr);background:#09090a}
+:where(.pc-directory) #listHead{padding:0 var(--pad);border-bottom:1px solid var(--line);display:grid;height:clamp(50px,8.45dvh,108px)}
+:where(.pc-directory) #heading,:where(.pc-directory) #finder{gap:.68em;min-width:0}
+:where(.pc-directory) #heading h1{font-size:clamp(18px,1.53vw,30px);line-height:1.25;margin-right:auto}
+:where(.pc-directory) #sub,:where(.pc-directory) #matches,:where(.pc-directory) .row small,:where(.pc-directory) .meta,:where(.pc-directory) .chapter-count,:where(.pc-directory) #miniCount{font-size:var(--small);color:var(--muted);font-variant-numeric:tabular-nums}
+:where(.pc-directory) #sub,:where(.pc-directory) #matches,:where(.pc-directory) .meta,:where(.pc-directory) .chapter-count{flex:none;white-space:nowrap}
+:where(.pc-directory) #back,:where(.pc-directory) #closeSearch{width:2em;height:2em;justify-content:center;margin-left:-.44em}
+:where(.pc-directory) #back{color:var(--orange)}
+:where(.pc-directory) #finder>svg{color:var(--orange);flex:none}
+:where(.pc-directory) #query{font-size:clamp(16px,1.38vw,24px);outline:none;flex:1;min-width:0;caret-color:var(--orange)}
+:where(.pc-directory) #query::-webkit-search-cancel-button{display:none}
+:where(.pc-directory) #query::placeholder{color:#a5a5a0}
+:where(.pc-directory) #closeSearch{margin:0 -.45em 0 0}
+:where(.pc-directory) #list{scrollbar-width:thin;scrollbar-color:#535355 #101011;overflow-y:auto;overscroll-behavior:contain;min-height:0;position:relative;outline:none;display:flex;flex-direction:column}
+:where(.pc-directory) #list::-webkit-scrollbar{width:5px}:where(.pc-directory) #list::-webkit-scrollbar-thumb{background:#555}
+:where(.pc-directory) .row{width:100%;gap:clamp(9px,1.04vw,26px);text-align:left;position:relative;isolation:isolate;flex:none;border-bottom:1px solid var(--line);padding:clamp(9px,1.3dvh,20px) var(--pad);animation:pc-fade .19s ease-out backwards}
+:where(.pc-directory) .row:last-child{border-bottom-color:transparent}
+:where(.pc-directory) .row:before{content:"";position:absolute;z-index:-1;inset:-1px 0;background:var(--orange);transform:scaleX(0);transform-origin:left;transition:transform .19s cubic-bezier(.3,.61,.2,1)}
+:where(.pc-directory) .row.selected:before{transform:scaleX(1)}
+:where(.pc-directory) #list[data-kind=live] .row{flex:1 0 auto;min-height:clamp(82px,12dvh,160px)}
+:where(.pc-directory) .number{flex:none;color:var(--orange);font:500 clamp(15px,1.33vw,28px)/1.22 var(--mono);width:4.25em;letter-spacing:-.02em;position:relative}
+:where(.pc-directory) .number sup{position:absolute;font:600 .67em/1 var(--mono);top:0;left:-.68em}
+:where(.pc-directory) .rowname{display:grid;margin-right:auto;gap:.3em;min-width:0;transition:transform .19s ease}
+:where(.pc-directory) .rowname strong{line-height:1.24;font-size:var(--title);letter-spacing:-.02em}
+:where(.pc-directory) .rowname small{font-size:clamp(14px,1.12vw,23px);font-weight:500;letter-spacing:.02em;line-height:1.3}
+:where(.pc-directory) .meta{font-size:clamp(14px,1.11vw,24px);margin-right:clamp(0px,.35vw,10px)}
+:where(.pc-directory) .go{width:clamp(33px,3.1vw,66px);aspect-ratio:1;flex:none;border-radius:50%;border:1px solid #6b6b66;color:var(--paper);justify-content:center}
+:where(.pc-directory) .go svg{width:45%;height:45%;stroke-width:2.35}
+:where(.pc-directory) .go.play svg{fill:currentColor;stroke:none;width:47%;height:47%;margin-left:4%}
+:where(.pc-directory) .row.selected,:where(.pc-directory) .row.selected .number,:where(.pc-directory) .row.selected .meta,:where(.pc-directory) .row.selected small,:where(.pc-directory) .row.selected .chapter-count{color:#080808}
+:where(.pc-directory) .row.selected .go{color:var(--orange);border-color:#080809;background:#080809}
+:where(.pc-directory) .row.selected .rowname{transform:translateX(4px)}
+:where(.pc-directory) #list[data-kind=chapter] .row{flex:1 0 auto;min-height:clamp(57px,8.4dvh,126px)}
+:where(.pc-directory) #list[data-kind=chapter] strong{font-size:clamp(20px,1.82vw,42px)}
+:where(.pc-directory) #list[data-kind=chapter] .number{width:2.6em}
+:where(.pc-directory) .row.short{min-height:clamp(63px,9.3dvh,136px)}
+:where(.pc-directory) .row.short strong{font:650 clamp(16px,1.45vw,28px)/1.43 var(--font);letter-spacing:0}
+:where(.pc-directory) .row.short .number{font-size:clamp(14px,1.18vw,24px);width:4.5em}
+:where(.pc-directory) .row.short small{font-size:var(--small)}
+:where(.pc-directory) .row.short:not(.released) .meta{font:500 var(--small)/1.3 var(--mono)}
+:where(.pc-directory) .row.short .go,:where(.pc-directory) #list[data-kind=chapter] .go{width:clamp(28px,2.4vw,46px)}
+:where(.pc-directory) .row.short.released:not(.selected) .go{color:var(--orange);border-color:var(--orange)}
+:where(.pc-directory) .row.short:not(.released):before{background:#222223}
+:where(.pc-directory) .row.short:not(.released).selected,:where(.pc-directory) .row.short:not(.released).selected .number{color:var(--paper)}
+:where(.pc-directory) .row.short:not(.released).selected .number{color:var(--orange)}
+:where(.pc-directory) .row.short:not(.released).selected .meta,:where(.pc-directory) .row.short:not(.released).selected small{color:#c1c1ba}
+:where(.pc-directory) .row.short:not(.released){cursor:default}
+:where(.pc-directory) .row.short:not(.released) .number{color:#aba9a3}
+:where(.pc-directory) .row.short:not(.released) strong{color:#cecec7}
+:where(.pc-directory) .row.short:not(.released).selected strong{color:var(--paper)}
+:where(.pc-directory) .empty{padding:var(--pad);margin:auto;text-align:center}:where(.pc-directory) .empty p{color:var(--muted)}:where(.pc-directory) .empty button{border-bottom:1px solid var(--orange);padding:6px 12px}
+:where(.pc-directory) footer{border-top:1px solid #555556;font-size:var(--small)}
+:where(.pc-directory) #all{gap:.7em;min-height:40px}
+:where(.pc-directory) #all b{font:650 clamp(14px,1.1vw,22px) var(--font)}
+:where(.pc-directory) #all span{color:#9b9b95;border-left:1px solid #454547;padding-left:1em;margin-left:.4em}
+:where(.pc-directory) #all svg{color:var(--orange);width:1.35em}
+:where(.pc-directory) .keys{gap:clamp(15px,1.62vw,30px);color:#bebeb8}
+:where(.pc-directory) .keys span{gap:5px}:where(.pc-directory) .keys kbd:last-of-type{margin-right:3px}
+:where(.pc-directory) .mobile-only{display:none}
+@media(max-width:1080px){
+ .pc-directory{--sx:4.9vw;--pad:1.76vw}
+ :where(.pc-directory) .keys{gap:12px}
+ :where(.pc-directory) #bodygrid{grid-template-columns:40% 60%}
+ :where(.pc-directory) #plate small{letter-spacing:0}
+ :where(.pc-directory) #sub{font-size:13px}
+}
+@media(min-width:851px) and (max-height:655px){
+ .pc-directory{--sy:7.3dvh;--title:clamp(22px,4.3dvh,29px)}
+ :where(.pc-directory) #desk{grid-template-rows:52px 1fr 40px}
+ :where(.pc-directory) #listHead{height:42px}
+ :where(.pc-directory) #list[data-kind=live] .row{min-height:69px;padding-block:6px}
+ :where(.pc-directory) .rowname{gap:.1em}
+ :where(.pc-directory) .caption{padding-bottom:12px}:where(.pc-directory) .view-label{padding-top:12px}
+ :where(.pc-directory) .steps button{width:30px}
+}
+@media(max-width:850px), (max-width:1000px) and (max-height:490px){
+ .pc-directory{--sx:3.4vw;--sy:clamp(33px,5.75dvh,60px);--pad:clamp(15px,3.3vw,24px);--small:13px;--title:clamp(20px,4.7vw,30px)}
+ :where(.pc-directory) #room{min-height:560px}
+ :where(.pc-directory) #desk{grid-template-rows:auto 1fr 43px}
+ :where(.pc-directory) .mast{display:grid;grid-template-columns:1fr auto;grid-template-rows:49px 38px}
+ :where(.pc-directory) #brand{justify-self:start;gap:8px}
+ :where(.pc-directory) #brand b{font-size:21px}
+ :where(.pc-directory) #brand span{font-size:12px;margin:2px 0 0 2px}
+ :where(.pc-directory) .mark{font-size:19px}
+ :where(.pc-directory) #volumes{grid-column:1/-1;grid-row:2;position:static;transform:none;gap:26px}
+ :where(.pc-directory) #volumes button{font-size:15px;padding:0}
+ :where(.pc-directory) .tools{gap:14px}
+ :where(.pc-directory) .tools button{font-size:14px}
+ :where(.pc-directory) #searchButton kbd{display:none}
+ :where(.pc-directory) #fullButton{padding-left:13px}
+ :where(.pc-directory) #bodygrid{grid-template-columns:1fr;grid-template-rows:clamp(140px,28dvh,320px) minmax(0,1fr)}
+ :where(.pc-directory) .preview{border:0;border-bottom:1px solid var(--line);grid-template-rows:1fr}
+ :where(.pc-directory) #stage{margin:6px 0;grid-area:1/1}
+ :where(.pc-directory) .guides{width:94%;height:82%}
+ :where(.pc-directory) #art{inset:10% 7% 17%}
+ :where(.pc-directory) #art .engraving svg{height:100%}
+ :where(.pc-directory) .view-label,:where(.pc-directory) .caption{position:absolute;left:0;right:0;height:auto;padding:0 var(--pad)}
+ :where(.pc-directory) .view-label{top:10px;letter-spacing:0;font-size:12px;pointer-events:none}
+ :where(.pc-directory) #count{font-size:13px}:where(.pc-directory) .view-label svg{width:14px}
+ :where(.pc-directory) .caption{bottom:9px;align-items:flex-end;pointer-events:none}:where(.pc-directory) .steps{pointer-events:auto}
+ :where(.pc-directory) #plate b{font-size:15px;text-shadow:0 2px 6px #000}
+ :where(.pc-directory) #plate small{display:none}
+ :where(.pc-directory) .steps button{width:32px}
+ :where(.pc-directory) #listHead{height:41px}
+ :where(.pc-directory) #heading h1{font-size:16px}:where(.pc-directory) #heading{gap:5px}
+ :where(.pc-directory) #sub,:where(.pc-directory) #matches{font-size:12px}
+ :where(.pc-directory) #finder{gap:6px}:where(.pc-directory) #finder>svg{width:17px}
+ :where(.pc-directory) #query{font-size:16px}:where(.pc-directory) #query::placeholder{font-size:13px}
+ :where(.pc-directory) .row{padding-inline:var(--pad);gap:8px}
+ :where(.pc-directory) #list[data-kind=live] .row{min-height:63px;padding-block:8px}
+ :where(.pc-directory) .rowname{gap:2px}
+ :where(.pc-directory) .rowname small{font-size:12px}
+ :where(.pc-directory) .row .number{font-size:clamp(13px,3.2vw,18px);width:4.05em}
+ :where(.pc-directory) .row .meta,:where(.pc-directory) .chapter-count{font-size:12px;margin:0}
+ :where(.pc-directory) .row .go{width:30px}:where(.pc-directory) .row.selected .rowname{transform:none}
+ :where(.pc-directory) .row.short strong{font-size:16px}
+ :where(.pc-directory) .row.short .number{font-size:13px;width:4.1em}
+ :where(.pc-directory) .row.short .go{width:26px}
+ :where(.pc-directory) #list[data-kind=chapter] .row{min-height:54px;padding-block:8px}
+ :where(.pc-directory) #list[data-kind=chapter] strong{font-size:18px}
+ :where(.pc-directory) #list[data-kind=chapter] .number{width:2em}
+ :where(.pc-directory) #list[data-kind=chapter] .row .go{border:0;width:21px}
+ :where(.pc-directory) #list[data-kind=chapter] .row .go svg{width:16px;height:16px}
+ :where(.pc-directory) #list[data-kind=chapter] .selected .go{background:transparent;color:#090909}
+ :where(.pc-directory) .keys,:where(.pc-directory) #all span{display:none}
+ :where(.pc-directory) .mobile-only{display:block}
+ :where(.pc-directory) #bodygrid[data-search=true]{grid-template-rows:0 minmax(0,1fr)}
+ :where(.pc-directory) #bodygrid[data-search=true] .preview{visibility:hidden}
+ :where(.pc-directory) #bodygrid[data-search=true] #listHead{height:50px}
+}
+@media(max-width:420px){
+ .pc-directory{--pad:13px;--title:19px}
+ :where(.pc-directory) .row{gap:6px}:where(.pc-directory) .go{width:27px!important}
+ :where(.pc-directory) .rowname small{font-size:12px;letter-spacing:0}
+ :where(.pc-directory) .row .number{font-size:12px}
+ :where(.pc-directory) #heading h1{font-size:15px}
+ :where(.pc-directory) #heading #sub{font-size:12px}
+ :where(.pc-directory) #miniCount{font-size:12px}
+}
+@media(max-width:374px){:where(.pc-directory) .row:not(.short) .meta{display:none}:where(.pc-directory) #heading #sub{font-size:11px}:where(.pc-directory) .row .number{width:3.8em}:where(.pc-directory) #searchButton span{display:none}}
+@media(max-height:735px) and (max-width:850px){:where(.pc-directory) #bodygrid{grid-template-rows:clamp(120px,23dvh,180px) minmax(0,1fr)}:where(.pc-directory) #art{inset:13% 9% 19%}:where(.pc-directory) .caption{bottom:6px}}
+@media(max-height:490px) and (max-width:1000px) and (min-width:600px) and (orientation:landscape){:where(.pc-directory) #room{min-height:360px}:where(.pc-directory) #desk{inset:0;grid-template-rows:45px 1fr 38px}:where(.pc-directory) #bodygrid{grid-template-rows:1fr;grid-template-columns:38% 62%}:where(.pc-directory) .mast{display:flex}:where(.pc-directory) #volumes{gap:15px}:where(.pc-directory) #brand span,:where(.pc-directory) .tools span{display:none}:where(.pc-directory) #bodygrid[data-search=true]{grid-template-rows:1fr}:where(.pc-directory) #bodygrid[data-search=true] .preview{visibility:visible}:where(.pc-directory) .caption{position:absolute}:where(.pc-directory) #plate b{font-size:13px}:where(.pc-directory) .steps{display:none}}
+@media(prefers-reduced-motion:reduce){:where(.pc-directory) *,:where(.pc-directory) *:before,:where(.pc-directory) *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+:where(.pc-directory) #sweep{transition:transform .32s cubic-bezier(.22,.8,.26,1)}
+:where(.pc-directory) #list[data-kind=sections] .row.short.selected:not(.released){box-shadow:inset 2px 0 0 var(--orange)}
+@media (max-width:540px){:where(.pc-directory) #list .row.short strong{font-size:15px}:where(.pc-directory) #list .row.short .number{font-size:12px}:where(.pc-directory) #list .row.short .meta{font-size:12px}:where(.pc-directory) #list .row.short.released .meta{display:none}
+:where(.pc-directory) #heading h1{overflow-wrap:anywhere;font-size:15px}:where(.pc-directory) #sub{letter-spacing:-.04em}
+:where(.pc-directory) #list .chapter-count{font-size:12px}:where(.pc-directory) #list[data-kind=chapter] .rowname strong{font-size:16px}}
+@media (max-width:360px){:where(.pc-directory) #sub{display:none}:where(.pc-directory) #list .chapter-count{white-space:normal;max-width:70px}}
+@media (prefers-reduced-motion:reduce){:where(.pc-directory) #sweep{transition:none}}
+
+/* Projection and print-plate treatment */
+.pc-directory{--sx:5.2vw;--sy:7.1dvh;--title:clamp(24px,min(2.62vw,4.75dvh),62px);--paper:#f4f2ea;--orange:#ff4b18;--muted:#bcbab6}
+:where(.pc-directory) #desk{grid-template-rows:clamp(60px,9.8dvh,128px) minmax(0,1fr) clamp(46px,7.55dvh,95px);box-shadow:0 0 0 3px #050505;border-color:#444}
+:where(.pc-directory) #bodygrid{grid-template-columns:44% 56%}
+:where(.pc-directory) #rail{position:relative;min-width:0;min-height:0;overflow:hidden}
+:where(.pc-directory) #list{height:100%;scrollbar-width:none}
+:where(.pc-directory) #list::-webkit-scrollbar{width:0}
+:where(.pc-directory) #track{position:absolute;inset:6px 4px 6px auto;background:#3333;width:4px;pointer-events:none}
+:where(.pc-directory) #slider{position:absolute;top:0;height:30%;inset-inline:0;background:#96958e;box-shadow:0 0 0 1px #07070721}
+:where(.pc-directory) #where{display:flex;align-items:center;gap:.55em;font-weight:650;min-height:28px;color:inherit;white-space:nowrap}
+:where(.pc-directory) #where:disabled{opacity:1}
+:where(.pc-directory) #where:hover:not(:disabled)>span{text-decoration:underline;text-underline-offset:4px}
+:where(.pc-directory) #where:focus-visible,:where(.pc-directory) .paper .steps button:focus-visible{outline-color:currentColor}
+:where(.pc-directory) #light{position:relative}
+:where(.pc-directory) #light[aria-pressed=true]{color:var(--paper)}
+:where(.pc-directory) #light:hover{color:var(--orange)}
+:where(.pc-directory) #light svg{width:1.45em;height:1.45em}
+:where(.pc-directory) .preview{--figure:#efece3;--etched:#858682;--signal:#ff501e;--blank:#121314;--plateText:#d7d5ce}
+:where(.pc-directory) .preview.paper{--figure:#1b1b1b;--etched:#656663;--signal:#df3a0a;--blank:#f0eee6;--plateText:#292a2a;color:#101112;background-color:#eae8e0;background-image:radial-gradient(#312d241f .82px,transparent .98px),radial-gradient(ellipse at 50% 42%,#fdfbf6 0%,#ebe9e2 90%);background-size:13px 13px,100% 100%}
+:where(.pc-directory) #stage{margin:1.4dvh 1.4vw}
+:where(.pc-directory) .view-label{color:var(--plateText);font-size:clamp(14px,1.07vw,24px);padding-top:clamp(16px,2.7dvh,40px)}
+:where(.pc-directory) .view-label svg{color:var(--signal);width:1.38em;height:1.38em}
+:where(.pc-directory) #count{font-size:clamp(15px,1.15vw,26px);font-weight:500;white-space:nowrap;gap:.5em}
+:where(.pc-directory) #count span:first-child{color:inherit}
+:where(.pc-directory) #count i{color:var(--signal);font-weight:850}
+:where(.pc-directory) .paper #plate small{color:#454641}
+:where(.pc-directory) .paper #art img{filter:drop-shadow(0 15px 11px #372c222e)}
+:where(.pc-directory) #plate b{font-size:clamp(20px,1.89vw,42px);letter-spacing:0}
+:where(.pc-directory) #plate small{font-size:clamp(13px,1vw,21px)}
+:where(.pc-directory) #plate{gap:5px}
+:where(.pc-directory) .paper .dial{opacity:.72}
+:where(.pc-directory) .paper .guides{opacity:.82}
+:where(.pc-directory) .paper .guides path:last-child{stroke:#555551}
+:where(.pc-directory) .paper .steps button{border-color:#908f89;background:#eeece5}
+:where(.pc-directory) .paper .steps button:hover:not(:disabled){background:#141414;color:var(--paper)}
+:where(.pc-directory) #stage.book .dial{opacity:.38}
+:where(.pc-directory) #stage.book .guides{opacity:.4}
+:where(.pc-directory) #stage.book #art .engraving svg{width:97%;height:100%}
+:where(.pc-directory) #art a:focus-visible{outline-color:currentColor}
+:where(.pc-directory) #art img{max-width:100%;max-height:100%;inset:0;margin:auto}
+:where(.pc-directory) #listHead{height:clamp(50px,8.3dvh,106px)}
+:where(.pc-directory) #heading h1{font-size:clamp(18px,1.56vw,34px)}
+:where(.pc-directory) #list[data-kind=live] .rowname small{font-size:clamp(15px,1.2vw,25px)}
+:where(.pc-directory) #list[data-kind=live] .meta{font-size:clamp(15px,1.18vw,24px)}
+:where(.pc-directory) .row:before{display:none}
+:where(.pc-directory) .row.selected{background-color:var(--orange)}
+:where(.pc-directory) .row.short:not(.released).selected{background:#252525}
+:where(.pc-directory) .row.selected .go{border-color:#131313;background:#101011;color:var(--orange)}
+:where(.pc-directory) #list[data-kind=chapter] .row.selected .go{background:transparent; border-color:#121212;color:#121212}
+:where(.pc-directory) .row.selected:focus-visible{outline:2px solid #eeeae2;outline-offset:-4px}
+:where(.pc-directory) #list[data-kind=chapter] .row{min-height:clamp(51px,7.4dvh,104px);padding-block:clamp(7px,1dvh,14px)}
+:where(.pc-directory) #list[data-kind=chapter] .rowname strong{font-size:clamp(19px,min(1.88vw,3.4dvh),40px)}
+:where(.pc-directory) #list[data-kind=chapter] .number{width:2em}
+:where(.pc-directory) #list[data-kind=chapter] .chapter-count{font-size:clamp(14px,1.08vw,24px)}
+:where(.pc-directory) #list[data-kind=chapter] .separator{border-top:1px solid #aaa}
+:where(.pc-directory) #list[data-kind=chapter] .separator:first-child{border-top:0}
+:where(.pc-directory) #list[data-kind=chapter] .separator:after{content:"上册";position:absolute;inset:auto auto auto 0;background:var(--ink);font-size:11px;line-height:1.3;color:var(--paper);writing-mode:vertical-rl;letter-spacing:.12em;padding:4px 1px}
+:where(.pc-directory) #list[data-kind=chapter] .separator[data-key=ch7]:after{content:"下册"}
+:where(.pc-directory) #list[data-kind=chapter] .row.selected .number{color:inherit}
+:where(.pc-directory) #list[data-kind=sections] .row.short{padding-block:clamp(12px,1.6dvh,23px);min-height:clamp(65px,9.3dvh,142px)}
+:where(.pc-directory) #list .short:not(.released) .number{color:#b2b2ad}
+:where(.pc-directory) #list .short:not(.released) .meta{color:#aeada9}
+:where(.pc-directory) #list .short:not(.released).selected .number{color:var(--orange)}
+:where(.pc-directory) #list .short:not(.released).selected .meta{color:#f0efeb}
+:where(.pc-directory) #list .row.short:not(.released) strong{color:#e0ded7}
+:where(.pc-directory) #list .short:not(.released).selected strong{color:var(--paper)}
+:where(.pc-directory) #list .short:not(.released).locate{cursor:pointer}
+:where(.pc-directory) #list .short:not(.released).locate .meta{color:#c5c5bb;font-family:var(--font)}
+:where(.pc-directory) #list .short.released .go{flex-shrink:0}
+:where(.pc-directory) #list .row.short .meta{font-size:var(--small)}
+:where(.pc-directory) #list .short.released .number{font-weight:670}
+:where(.pc-directory) #room.projecting #architecture{visibility:hidden}
+:where(.pc-directory) #room.projecting #desk{inset:0;box-shadow:none;border:none}
+:where(.pc-directory) #room.projecting .rowname small,:where(.pc-directory) #room.projecting .row.short strong{font-size:1.13em}
+:where(.pc-directory) #room.projecting .keys,:where(.pc-directory) #room.projecting #sub,:where(.pc-directory) #room.projecting #count{font-size:var(--med)}
+:where(.pc-directory) #room.projecting #list[data-kind=live] .rowname strong{font-size:min(3vw,5.5dvh)}
+@media(min-width:851px) and (max-width:1140px){
+ .pc-directory{--sx:4vw;--pad:1.65vw}
+ :where(.pc-directory) #bodygrid{grid-template-columns:42% 58%}
+ :where(.pc-directory) #plate small{font-size:12px;letter-spacing:0}
+ :where(.pc-directory) #plate b{font-size:21px}
+ :where(.pc-directory) #list[data-kind=chapter] .rowname strong{font-size:20px}
+ :where(.pc-directory) #list[data-kind=live] .rowname small{font-size:14px}
+ :where(.pc-directory) .steps button{width:32px}
+ :where(.pc-directory) .tools{gap:14px}
+ :where(.pc-directory) #searchButton kbd{display:none}
+ :where(.pc-directory) #list .row.short .number{width:4.25em}
+ :where(.pc-directory) #count{font-size:14px}
+}
+@media(min-width:851px) and (max-height:655px){
+ .pc-directory{--sy:5.8dvh;--title:clamp(22px,4.3dvh,29px)}
+ :where(.pc-directory) #desk{grid-template-rows:51px minmax(0,1fr) 40px}
+ :where(.pc-directory) #listHead{height:42px}
+ :where(.pc-directory) #list[data-kind=chapter] .row{min-height:43px}
+ :where(.pc-directory) #plate b{font-size:18px}
+ :where(.pc-directory) .view-label{padding-top:10px}
+ :where(.pc-directory) .caption{padding-bottom:14px}
+}
+@media(max-width:850px), (max-width:1000px) and (max-height:490px){
+ .pc-directory{--sx:3.2vw;--sy:clamp(28px,5.1dvh,55px);--title:clamp(20px,4.7vw,30px)}
+ :where(.pc-directory) #desk{grid-template-rows:auto minmax(0,1fr) 43px}
+ :where(.pc-directory) #bodygrid{grid-template-columns:1fr;grid-template-rows:clamp(146px,29dvh,318px) minmax(0,1fr)}
+ :where(.pc-directory) #plate b{font-size:16px}
+ :where(.pc-directory) .paper #plate b{text-shadow:none}
+ :where(.pc-directory) .view-label{font-size:12px;top:7px;padding:0 var(--pad);pointer-events:auto}
+ :where(.pc-directory) .view-label svg{width:15px;height:15px}
+ :where(.pc-directory) #count{font-size:13px;gap:4px}
+ :where(.pc-directory) #stage{margin:0 4px}
+ :where(.pc-directory) #art{inset:12% 7% 17%}
+ :where(.pc-directory) #art .engraving svg{height:95%}
+ :where(.pc-directory) #listHead{height:42px}
+ :where(.pc-directory) #heading h1{font-size:16px}
+ :where(.pc-directory) #list[data-kind=live] .rowname small{font-size:13px}
+ :where(.pc-directory) #list[data-kind=live] .meta{font-size:13px}
+ :where(.pc-directory) #list[data-kind=chapter] .row{min-height:52px}
+ :where(.pc-directory) #list[data-kind=chapter] .rowname strong{font-size:18px}
+ :where(.pc-directory) #list[data-kind=chapter] .chapter-count{font-size:13px}
+ :where(.pc-directory) #list[data-kind=chapter] .row.selected .go{border:0}
+ :where(.pc-directory) #list[data-kind=chapter] .separator:after{display:none}
+ :where(.pc-directory) #list[data-kind=sections] .row.short{min-height:58px;padding-block:12px}
+ :where(.pc-directory) #list .row.short .meta{font-size:12px}
+ :where(.pc-directory) #list .row.short.released .meta{display:none}
+ :where(.pc-directory) #track{width:2px;right:2px}
+ :where(.pc-directory) .tools button{min-width:28px;min-height:38px;justify-content:center}
+ :where(.pc-directory) #fullButton{padding-left:12px}
+ :where(.pc-directory) #light{margin-right:-4px}
+ :where(.pc-directory) .tools{gap:10px}
+ :where(.pc-directory) #room.projecting #list[data-kind=live] .rowname strong{font-size:var(--title)}
+}
+@media(max-width:475px){
+ :where(.pc-directory) #brand span{font-size:12px}
+ :where(.pc-directory) #searchButton span{display:none}
+ :where(.pc-directory) #list[data-kind=live] .rowname small{font-size:12px}
+ :where(.pc-directory) #list[data-kind=chapter] .chapter-count{font-size:12px}
+ :where(.pc-directory) #list[data-kind=chapter] .rowname strong{font-size:16px}
+ :where(.pc-directory) #list[data-kind=chapter] .row{padding-right:8px}
+ :where(.pc-directory) #heading h1{font-size:15px}
+ :where(.pc-directory) #list[data-kind=live] .meta{font-size:12px}
+}
+@media(max-width:420px){.pc-directory{--title:19px}:where(.pc-directory) #heading{gap:4px}:where(.pc-directory) #count{font-size:12px}}
+@media(max-width:370px){:where(.pc-directory) #brand span{display:none}:where(.pc-directory) #plate b{font-size:14px}}
+@media(max-height:735px) and (max-width:850px){:where(.pc-directory) #bodygrid{grid-template-rows:clamp(120px,23dvh,180px) minmax(0,1fr)}:where(.pc-directory) #art{inset:15% 9% 20%}:where(.pc-directory) .caption{bottom:5px}}
+@media(max-width:1000px) and (max-height:490px) and (orientation:landscape) and (min-width:600px){
+ :where(.pc-directory) #room{min-height:320px}:where(.pc-directory) #desk{inset:0;grid-template-rows:46px 1fr 39px}
+ :where(.pc-directory) #bodygrid{grid-template-columns:38% 62%;grid-template-rows:1fr}
+ :where(.pc-directory) #list[data-kind=live] .row{min-height:59px}
+}
+@media(max-width:850px) and (min-height:491px){:where(.pc-directory) #bodygrid[data-search=true]{grid-template-rows:0 minmax(0,1fr)}}
+@media(max-width:599px){
+ :where(.pc-directory) #room:has(#bodygrid[data-search=true]){min-height:300px;height:100dvh}
+ :where(.pc-directory) #bodygrid[data-search=true]{grid-template-rows:0 minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){:where(.pc-directory) #sweep{transition:none!important}}
+
+:where(.pc-directory) #stage.book + .caption #plate small{font-family:var(--font);letter-spacing:0;line-height:1.45}
+
+/* A fifth topic fits the front page at 16:9 and 16:10. Longer lists scroll. */
+@media(min-width:851px) and (min-height:491px), (min-width:1001px){
+ :where(.pc-directory) #list[data-kind=live] .row{min-height:clamp(64px,9.3dvh,160px);padding-block:clamp(4px,.59dvh,16px)}
+ :where(.pc-directory) #list[data-kind=live] .rowname strong{font-size:clamp(23px,min(2.62vw,4.28dvh),62px)}
+ :where(.pc-directory) #list[data-kind=live] .rowname{gap:clamp(2px,.42dvh,8px)}
+ :where(.pc-directory) #room.projecting #list[data-kind=live] .rowname strong{font-size:clamp(23px,min(3vw,4.9dvh),72px)}
+}
+@media(max-width:420px){
+ :where(.pc-directory) #list[data-kind=live] .row{gap:6px;padding-inline:10px}
+ :where(.pc-directory) #list[data-kind=live] .row .number{width:3.8em}
+ :where(.pc-directory) #list[data-kind=live] .row .go{width:25px}
+}
+/* Keep the photographic and animated views registered to the same drawing area. */
+.pc-directory #room{height:var(--pc-height,100dvh)}
+.pc-directory #room:fullscreen{height:100%;width:100%;background:var(--ink)}
+.pc-directory #art .v-bench{inset:0}
+.pc-directory #art .v-bench canvas{max-width:100%;max-height:100%}
+.pc-directory #art .engraving{pointer-events:none}
+.pc-directory #art a .engraving{width:100%;height:100%}
+.pc-directory #art a:has(.engraving){pointer-events:auto}
+.pc-directory #list{overflow-anchor:none}
+.pc-directory #list .row{overflow-wrap:anywhere}
+.pc-directory #room:has(#bodygrid[data-search=true]){min-height:0}
+@media (max-width:1000px) and (max-height:490px) and (min-width:600px) and (orientation:landscape){
+ .pc-directory #volumes{position:absolute;inset:0 auto auto 50%;transform:translateX(-50%)}
+ .pc-directory #architecture{display:none}
+}
+@media (max-width:1000px) and (max-height:500px){
+ .pc-directory #room:has(#bodygrid[data-search=true]) #architecture{display:none}
+ .pc-directory #room:has(#bodygrid[data-search=true]) #desk{inset:0;grid-template-rows:auto minmax(0,1fr)}
+ .pc-directory #room:has(#bodygrid[data-search=true]) footer{display:none}
+}
+@media (max-height:330px){
+ .pc-directory #room:has(#bodygrid[data-search=true]) .mast{display:none}
+ .pc-directory #room:has(#bodygrid[data-search=true]) #desk{grid-template-rows:minmax(0,1fr)}
+ .pc-directory #bodygrid[data-search=true]{grid-template-columns:1fr;grid-template-rows:0 minmax(0,1fr)}
+ .pc-directory #bodygrid[data-search=true] .preview{visibility:hidden}
+}
+/* Set the same optical margins for the perspective lettering across system font sets. */
+.pc-directory .panel text{font-family:Arial,"Helvetica Neue",sans-serif;font-weight:700;font-size:108px;stroke-width:5px}
+.pc-directory #desk{box-shadow:none}
+.pc-directory .floor text{transform:skewX(-9deg) translate(8px,-1px)}
+.pc-directory #plate small{letter-spacing:0}
+@media(min-width:1141px){
+ .pc-directory #volumes{gap:clamp(24px,3.4vw,74px)}
+ .pc-directory #volumes button{color:var(--paper)}
+ .pc-directory #volumes button:is([aria-pressed=true],:hover){color:var(--orange)}
+ .pc-directory .tools{margin-right:1vw}
+ .pc-directory #brand{gap:1vw}
+ .pc-directory #brand b{letter-spacing:.018em}
+ .pc-directory .caption{padding-bottom:2.65dvh}
+}
+@media(max-width:475px){
+ .pc-directory #art{inset:15% 7% 18%}
+ .pc-directory #list[data-kind=live] .row{min-height:58px;padding-block:6px}
+ .pc-directory #listHead{height:auto;min-height:42px}
+ .pc-directory #heading h1{padding-block:4px}
+ .pc-directory #list[data-kind=live] .row .meta{display:inline}
+ .pc-directory #heading #sub{display:block;font-size:11px}
+ .pc-directory #heading{gap:2px}
+}
+@media(max-width:349px){
+ .pc-directory #list[data-kind=live] .row .meta{display:none}
+ .pc-directory #heading #sub{display:none}
+}
+@media (min-width:600px) and (max-width:1000px) and (max-height:490px) and (orientation:landscape){
+ .pc-directory .steps{display:flex}
+ .pc-directory .steps button{width:31px}
+ .pc-directory #art{inset:15% 7% 18%}
+ .pc-directory .caption{align-items:center;bottom:6px}
+ .pc-directory #plate b{font-size:14px}
+ .pc-directory .view-label{top:3px}
+}
+@media (min-width:851px) and (max-width:1000px) and (max-height:490px) and (orientation:landscape){
+ .pc-directory #desk{grid-template-rows:46px minmax(0,1fr) 39px}
+ .pc-directory #list[data-kind=live] .rowname strong{font-size:24px}
+ .pc-directory .mast{display:flex}
+ .pc-directory #list[data-kind=live] .row{padding-block:6px}
+}
+
+@media(min-width:1001px) and (min-height:660px){
+ .pc-directory #list[data-kind=live]:has(>.row:nth-child(7):last-child) .row{min-height:7.95dvh;padding-block:.34dvh}
+ .pc-directory #room #list[data-kind=live]:has(>.row:nth-child(7):last-child) .rowname strong{font-size:clamp(22px,min(2.42vw,3.8dvh),59px)}
+ .pc-directory #list[data-kind=live]:has(>.row:nth-child(7):last-child) .rowname{gap:.2dvh}
+}
+@media(min-width:1001px) and (min-height:660px){
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(8):last-child) .row{min-height:6.94dvh;padding-block:.22dvh}
+.pc-directory #room #list[data-kind=live]:has(>.row:nth-child(8):last-child) .rowname strong{font-size:clamp(19px,min(2.16vw,3.2dvh),52px)}
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(8):last-child) .rowname{gap:.11dvh}
+}
+
+@media(min-width:1001px) and (min-height:660px){
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(9):last-child) .row{min-height:6.15dvh;padding-block:.22dvh}
+.pc-directory #room #list[data-kind=live]:has(>.row:nth-child(9):last-child) .rowname strong{font-size:clamp(19px,min(2.04vw,2.9dvh),52px)}
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(9):last-child) .rowname{gap:.11dvh}
+}
+
+@media(min-width:1001px) and (min-height:660px){
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(10):last-child) .row{min-height:5.49dvh;padding-block:.22dvh}
+.pc-directory #room #list[data-kind=live]:has(>.row:nth-child(10):last-child) .rowname strong{font-size:clamp(19px,min(1.96vw,2.62dvh),52px)}
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(10):last-child) .rowname{gap:.11dvh}
+}
+
+@media(min-width:1001px) and (min-height:660px){
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(11):last-child) .row{min-height:4.99dvh;padding-block:.22dvh}
+.pc-directory #room #list[data-kind=live]:has(>.row:nth-child(11):last-child) .rowname strong{font-size:clamp(19px,min(1.9vw,2.43dvh),52px)}
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(11):last-child) .rowname{gap:.11dvh}
+}
+
+@media(min-width:1001px) and (min-height:660px){
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(12):last-child) .row{min-height:4.58dvh;padding-block:.22dvh}
+.pc-directory #room #list[data-kind=live]:has(>.row:nth-child(12):last-child) .rowname strong{font-size:clamp(19px,min(1.8vw,2.25dvh),52px)}
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(12):last-child) .rowname{gap:.11dvh}
+}
+
+@media(min-width:1001px) and (min-height:660px){
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(13):last-child) .row{min-height:4.18dvh;padding-block:.22dvh}
+.pc-directory #room #list[data-kind=live]:has(>.row:nth-child(13):last-child) .rowname strong{font-size:clamp(19px,min(1.72vw,2.1dvh),52px)}
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(13):last-child) .rowname{gap:.11dvh}
+}
+
+@media(min-width:1001px) and (min-height:660px){
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(14):last-child) .row{min-height:4.01dvh;padding-block:.22dvh}
+.pc-directory #room #list[data-kind=live]:has(>.row:nth-child(14):last-child) .rowname strong{font-size:clamp(19px,min(1.7vw,2.04dvh),52px)}
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(14):last-child) .rowname{gap:.11dvh}
+}
+
+@media(min-width:1001px) and (min-height:660px){
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(15):last-child) .row{min-height:3.77dvh;padding-block:.22dvh}
+.pc-directory #room #list[data-kind=live]:has(>.row:nth-child(15):last-child) .rowname strong{font-size:clamp(19px,min(1.65vw,1.96dvh),52px)}
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(15):last-child) .rowname{gap:.11dvh}
+}
+
+@media(min-width:1001px) and (min-height:660px){
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(16):last-child) .row{min-height:3.53dvh;padding-block:.22dvh}
+.pc-directory #room #list[data-kind=live]:has(>.row:nth-child(16):last-child) .rowname strong{font-size:clamp(18px,min(1.6vw,1.85dvh),52px)}
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(16):last-child) .rowname{gap:.11dvh}
+}
+
+@media(min-width:1001px) and (min-height:660px){
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(17):last-child) .row{min-height:3.32dvh;padding-block:.22dvh}
+.pc-directory #room #list[data-kind=live]:has(>.row:nth-child(17):last-child) .rowname strong{font-size:clamp(17px,min(1.52vw,1.75dvh),52px)}
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(17):last-child) .rowname{gap:.11dvh}
+}
+
+@media(min-width:1001px) and (min-height:660px){
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(18):last-child) .row{min-height:3.13dvh;padding-block:.22dvh}
+.pc-directory #room #list[data-kind=live]:has(>.row:nth-child(18):last-child) .rowname strong{font-size:clamp(16px,min(1.45vw,1.65dvh),52px)}
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(18):last-child) .rowname{gap:.11dvh}
+}
+
+@media(min-width:1001px) and (min-height:660px){
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(19):last-child) .row{min-height:2.96dvh;padding-block:.22dvh}
+.pc-directory #room #list[data-kind=live]:has(>.row:nth-child(19):last-child) .rowname strong{font-size:clamp(15px,min(1.38vw,1.56dvh),52px)}
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(19):last-child) .rowname{gap:.11dvh}
+}
+
+@media(min-width:1001px) and (min-height:660px){
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(20):last-child) .row{min-height:2.81dvh;padding-block:.22dvh}
+.pc-directory #room #list[data-kind=live]:has(>.row:nth-child(20):last-child) .rowname strong{font-size:clamp(14px,min(1.32vw,1.48dvh),52px)}
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(20):last-child) .rowname{gap:.11dvh}
+}
+
+@media(min-width:1001px) and (min-height:660px){
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(21):last-child) .row{min-height:2.67dvh;padding-block:.22dvh}
+.pc-directory #room #list[data-kind=live]:has(>.row:nth-child(21):last-child) .rowname strong{font-size:clamp(14px,min(1.26vw,1.41dvh),52px)}
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(21):last-child) .rowname{gap:.11dvh}
+}
+
+@media(min-width:1001px) and (min-height:660px){
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(22):last-child) .row{min-height:2.55dvh;padding-block:.22dvh}
+.pc-directory #room #list[data-kind=live]:has(>.row:nth-child(22):last-child) .rowname strong{font-size:clamp(14px,min(1.22vw,1.35dvh),52px)}
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(22):last-child) .rowname{gap:.11dvh}
+}
+
+@media(min-width:1001px) and (min-height:660px){
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(23):last-child) .row{min-height:2.44dvh;padding-block:.22dvh}
+.pc-directory #room #list[data-kind=live]:has(>.row:nth-child(23):last-child) .rowname strong{font-size:clamp(14px,min(1.19vw,1.30dvh),52px)}
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(23):last-child) .rowname{gap:.11dvh}
+}
+
+@media(min-width:1001px) and (min-height:660px){
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(24):last-child) .row{min-height:2.34dvh;padding-block:.22dvh}
+.pc-directory #room #list[data-kind=live]:has(>.row:nth-child(24):last-child) .rowname strong{font-size:clamp(14px,min(1.16vw,1.25dvh),52px)}
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(24):last-child) .rowname{gap:.11dvh}
+}
+
+@media(min-width:1001px) and (min-height:660px){
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(25):last-child) .row{min-height:2.25dvh;padding-block:.22dvh}
+.pc-directory #room #list[data-kind=live]:has(>.row:nth-child(25):last-child) .rowname strong{font-size:clamp(14px,min(1.13vw,1.20dvh),52px)}
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(25):last-child) .rowname{gap:.11dvh}
+}
+
+@media(min-width:1001px) and (min-height:660px){
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(26):last-child) .row{min-height:2.16dvh;padding-block:.22dvh}
+.pc-directory #room #list[data-kind=live]:has(>.row:nth-child(26):last-child) .rowname strong{font-size:clamp(14px,min(1.10vw,1.16dvh),52px)}
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(26):last-child) .rowname{gap:.11dvh}
+}
+
+@media(min-width:1001px) and (min-height:660px){
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(27):last-child) .row{min-height:2.08dvh;padding-block:.22dvh}
+.pc-directory #room #list[data-kind=live]:has(>.row:nth-child(27):last-child) .rowname strong{font-size:clamp(14px,min(1.08vw,1.12dvh),52px)}
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(27):last-child) .rowname{gap:.11dvh}
+}
+
+@media(min-width:1001px) and (min-height:660px){
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(30):last-child) .row{min-height:1.92dvh;padding-block:.13dvh}
+.pc-directory #room #list[data-kind=live]:has(>.row:nth-child(30):last-child) .rowname strong{font-size:clamp(14px,min(1.08vw,1.07dvh),52px)}
+.pc-directory #list[data-kind=live]:has(>.row:nth-child(30):last-child) .rowname{gap:.11dvh}
+}

@@ -1,0 +1,39 @@
+html,body{background:#0d0d0d;color:#eeede8;margin:0}
+.boot-panel,.boot-panel *{box-sizing:border-box}
+.boot-panel[hidden],.boot-panel [hidden],.boot-panel:not(.boot-error) .boot-fault{display:none!important}
+.boot-panel{position:fixed;inset:0;z-index:70;display:flex;align-items:center;justify-content:center;flex-direction:column;background:#0d0d0d;color:#eeede8;pointer-events:none;text-align:center;font:14px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%;user-select:none}
+.boot-tiles{width:clamp(45px,7vmin,72px);aspect-ratio:1;display:grid;grid-template:repeat(3,1fr)/repeat(3,1fr);gap:6%}
+.boot-tiles i{background:#eeede8;animation:boot-pixel .15s calc(var(--i)*47ms) cubic-bezier(.19,.69,.32,1) both}
+.boot-tiles i:nth-child(5){background:#ff4f1f}
+@keyframes boot-pixel{from{transform:scale(0)}to{transform:scale(1)}}
+.boot-copy{position:absolute;inset:calc(50% + clamp(45px,6vmin,62px)) 0 auto;display:grid;justify-items:center;gap:6px}
+.boot-copy strong{letter-spacing:.08em;font:inherit;font-weight:600;font-size:clamp(15px,1.4vw,18px)}
+.boot-copy span{font-size:clamp(12px,1vw,14px);color:#c6c6be}
+.boot-track{width:min(62vw,255px);margin-top:8px;height:1px;background:#484844}
+.boot-track i{display:block;background:#ff4f1f;width:100%;height:100%;transform:scaleX(0);transform-origin:left}
+/* Once the cover is live, only the pending instrument's slot carries the status. */
+#boot-slot{inset:53.7% 50% auto auto;transform:translate(50%,-50%);width:max-content;max-width:97vw;gap:clamp(6px,1.35vh,16px);background:transparent}
+#boot-slot .boot-copy{position:relative;inset:auto;gap:3px}
+#boot-slot .boot-tiles{width:clamp(22px,5.6vmin,59px)}
+#boot-slot .boot-copy strong{font-size:clamp(13px,2.1vh,18px)}
+#boot-slot .boot-track{margin-top:6px}
+body:has(#boot-slot) #jt-room:not(.in-flight) .jt-engine{visibility:hidden}
+body:not(:has(#jt-room:not(.in-flight))) #boot-slot,body:has(#jt-wheel-mask) #boot-slot{display:none}
+@media(max-aspect-ratio:84/100){
+ #boot-slot{top:55%}
+ #boot-slot .boot-copy span{font-size:clamp(10px,2.55vw,12px);white-space:nowrap}
+ #boot-slot .boot-track{width:min(52vw,255px)}
+}
+@media(max-width:380px){#boot-slot .boot-copy span{transform:scaleX(.84)}}
+@media(max-height:550px) and (orientation:landscape){
+ #boot-slot{gap:4px}#boot-slot .boot-tiles{width:5.5vh}#boot-slot .boot-copy{gap:1px;line-height:1.22}
+ #boot-slot .boot-copy strong{font-size:clamp(10px,3vh,14px)}#boot-slot .boot-copy span{font-size:clamp(9px,2.7vh,12px)}
+ #boot-slot .boot-track{margin-top:3px;width:50%}
+}
+.boot-panel.boot-error{pointer-events:auto}
+.boot-error .boot-fault{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;padding:13px}
+.boot-panel.boot-error button{background:#0d0d0d;color:#eeede8;border:1px solid #888;margin:0;font-family:inherit;font-weight:600;font-size:14px;line-height:1.4;padding:6px 12px;cursor:pointer}
+.boot-panel.boot-error button:first-of-type{color:#0d0d0d;background:#ff5124;border-color:#ff5124}
+#boot-warning{inset:auto 50% max(12px,env(safe-area-inset-bottom)) auto;transform:translateX(50%);width:max-content;max-width:96vw;border:1px solid #51514c}
+@media(prefers-reduced-motion:reduce){.boot-tiles i{animation:none}}
+@media print{.boot-panel{display:none!important}}

@@ -1,0 +1,25 @@
+
+bed(9.2,-2.154,.263,2.78)
+group=collection('02 • Probability rails')
+for x in [-4.272,.432]:barrel('Column',x,-2.126,2.147,.084,'Chrome',-.012)
+for i in range(6):
+ y=-1.682+.69*i
+ bank(-1.92,y,4.97,.582,1.081)
+ box('Graduated porcelain',(-1.851,y,.585),(4.184,.415,.047),'Ivory',.037)
+ ticks(-3.791,y+.081,.616,3.94,40,.105)
+ text(str(i)+('+' if i==5 else ''),(-4.119,y,.61),.163,'Porcelain')
+ silverRail(-3.91,.254,y-.116,.633,.031)
+ k='moveXp'+str(i)
+ cursor(k,-3.791,y,.765,.057,.283)
+ ring('Clamp',(-3.791,y-.116,.633),.084,.166,'Brushed','x',.034,k)
+barrel('Mean',.677,-2.154,2.18,.045,'Steel',.503)
+cursor('moveYmean',.638,-1.682,.683,.35,.072)
+barrel('Slide',.677,-1.772,-1.592,.119,'Signal',.503,'moveYmean')
+group=collection('04 • Thermal meter')
+bank(2.755,-.027,3.213,4.232,1.319)
+ranges[code]=((0,1000),(0,8))
+dial(0,2.166,1.19,.808,z=1.045)
+dial(1,3.308,-.148,.865,z=1.045)
+ctrl(1.958,-1.199,'wheel',.493,.893)
+ctrl(3.428,-1.512,'selector',.265,.888)
+

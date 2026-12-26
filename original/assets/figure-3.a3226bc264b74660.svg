@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" role="img" aria-labelledby="title desc" font-family="system-ui, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title id="title">空气的转换曲线</title><desc id="desc">工程手册给出十九组压力和上下两支温度。上支在 10、20 和 40 MPa 处的近似温度分别为 606、555 和 386 K。10 MPa 下的两个橙点分别为 550 K 和 650 K。</desc>
+<rect x="0" y="0" width="1280" height="800" fill="#0d0d0d" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="250" height="8" fill="#ff4f1f" stroke="none" stroke-width="2"/>
+<path d="M250 0L250 9" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M262 0L262 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M274 0L274 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M286 0L286 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M298 0L298 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M310 0L310 9" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M322 0L322 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M334 0L334 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M346 0L346 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M358 0L358 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M370 0L370 9" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M382 0L382 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M394 0L394 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M406 0L406 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M418 0L418 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M430 0L430 9" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M442 0L442 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M454 0L454 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M466 0L466 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M478 0L478 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M490 0L490 9" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M502 0L502 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M514 0L514 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M526 0L526 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M538 0L538 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M550 0L550 9" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M562 0L562 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M574 0L574 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M586 0L586 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M598 0L598 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M610 0L610 9" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M622 0L622 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M634 0L634 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M646 0L646 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M658 0L658 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M670 0L670 9" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M682 0L682 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M694 0L694 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M706 0L706 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M718 0L718 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M730 0L730 9" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M742 0L742 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M754 0L754 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M766 0L766 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M778 0L778 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M790 0L790 9" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M802 0L802 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M814 0L814 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M826 0L826 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M838 0L838 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M850 0L850 9" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M862 0L862 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M874 0L874 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M886 0L886 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M898 0L898 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M910 0L910 9" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M922 0L922 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M934 0L934 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M946 0L946 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M958 0L958 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M970 0L970 9" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M982 0L982 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M994 0L994 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1006 0L1006 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1018 0L1018 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1030 0L1030 9" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1042 0L1042 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1054 0L1054 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1066 0L1066 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1078 0L1078 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1090 0L1090 9" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1102 0L1102 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1114 0L1114 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1126 0L1126 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1138 0L1138 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1150 0L1150 9" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1162 0L1162 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1174 0L1174 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1186 0L1186 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1198 0L1198 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1210 0L1210 9" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1222 0L1222 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1234 0L1234 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1246 0L1246 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1258 0L1258 5" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M1270 0L1270 9" fill="none" stroke="#bebdb5" stroke-width="1"/>
+<path d="M52 41H66L55 80H41ZM74 41H88L77 80H63Z" fill="#ff4f1f" stroke="none" stroke-linejoin="round" stroke-width="0"/>
+<text x="110" y="78" text-anchor="start" fill="#eeede8" font-weight="800" font-size="45" >空气的转换曲线</text>
+<text x="43" y="126" text-anchor="start" fill="#bebdb5" font-weight="500" font-size="26" >在同一压力下，比较入口温度与上支温度。</text>
+<text x="1229" y="73" text-anchor="end" fill="#bebdb5" font-weight="600" font-size="22" font-family="Menlo, Consolas, monospace">AIR  /  INVERSION</text>
+<text x="1229" y="123" text-anchor="end" fill="#ff754e" font-weight="700" font-size="25" font-family="Menlo, Consolas, monospace">§ 2.11   /   03</text>
+<path d="M42 151L1238 151" fill="none" stroke="#494944" stroke-width="2"/>
+<path d="M126 643.0L847 643.0" fill="none" stroke="#494944" stroke-width="1"/>
+<text x="108" y="651.0" text-anchor="end" fill="#bebdb5" font-weight="500" font-size="23" font-family="Menlo, Consolas, monospace">0</text>
+<path d="M126 586.2L847 586.2" fill="none" stroke="#494944" stroke-width="1"/>
+<text x="108" y="594.2" text-anchor="end" fill="#bebdb5" font-weight="500" font-size="23" font-family="Menlo, Consolas, monospace">100</text>
+<path d="M126 529.4L847 529.4" fill="none" stroke="#494944" stroke-width="1"/>
+<text x="108" y="537.4" text-anchor="end" fill="#bebdb5" font-weight="500" font-size="23" font-family="Menlo, Consolas, monospace">200</text>
+<path d="M126 472.6L847 472.6" fill="none" stroke="#494944" stroke-width="1"/>
+<text x="108" y="480.6" text-anchor="end" fill="#bebdb5" font-weight="500" font-size="23" font-family="Menlo, Consolas, monospace">300</text>
+<path d="M126 415.8L847 415.8" fill="none" stroke="#494944" stroke-width="1"/>
+<text x="108" y="423.8" text-anchor="end" fill="#bebdb5" font-weight="500" font-size="23" font-family="Menlo, Consolas, monospace">400</text>
+<path d="M126 359.0L847 359.0" fill="none" stroke="#494944" stroke-width="1"/>
+<text x="108" y="367.0" text-anchor="end" fill="#bebdb5" font-weight="500" font-size="23" font-family="Menlo, Consolas, monospace">500</text>
+<path d="M126 302.20000000000005L847 302.20000000000005" fill="none" stroke="#494944" stroke-width="1"/>
+<text x="108" y="310.20000000000005" text-anchor="end" fill="#bebdb5" font-weight="500" font-size="23" font-family="Menlo, Consolas, monospace">600</text>
+<path d="M126 245.40000000000003L847 245.40000000000003" fill="none" stroke="#494944" stroke-width="1"/>
+<text x="108" y="253.40000000000003" text-anchor="end" fill="#bebdb5" font-weight="500" font-size="23" font-family="Menlo, Consolas, monospace">700</text>
+<path d="M126 188.60000000000002L847 188.60000000000002" fill="none" stroke="#494944" stroke-width="1"/>
+<text x="108" y="196.60000000000002" text-anchor="end" fill="#bebdb5" font-weight="500" font-size="23" font-family="Menlo, Consolas, monospace">800</text>
+<path d="M126 188.60000000000002L126 643" fill="none" stroke="#494944" stroke-width="1"/>
+<text x="126" y="678" text-anchor="middle" fill="#bebdb5" font-weight="500" font-size="23" font-family="Menlo, Consolas, monospace">0</text>
+<path d="M286 188.60000000000002L286 643" fill="none" stroke="#494944" stroke-width="1"/>
+<text x="286" y="678" text-anchor="middle" fill="#bebdb5" font-weight="500" font-size="23" font-family="Menlo, Consolas, monospace">10</text>
+<path d="M446 188.60000000000002L446 643" fill="none" stroke="#494944" stroke-width="1"/>
+<text x="446" y="678" text-anchor="middle" fill="#bebdb5" font-weight="500" font-size="23" font-family="Menlo, Consolas, monospace">20</text>
+<path d="M606 188.60000000000002L606 643" fill="none" stroke="#494944" stroke-width="1"/>
+<text x="606" y="678" text-anchor="middle" fill="#bebdb5" font-weight="500" font-size="23" font-family="Menlo, Consolas, monospace">30</text>
+<path d="M766 188.60000000000002L766 643" fill="none" stroke="#494944" stroke-width="1"/>
+<text x="766" y="678" text-anchor="middle" fill="#bebdb5" font-weight="500" font-size="23" font-family="Menlo, Consolas, monospace">40</text>
+<path d="M126 188.60000000000002L126 643" fill="none" stroke="#eeede8" stroke-width="2"/>
+<path d="M126 643L847 643" fill="none" stroke="#eeede8" stroke-width="2"/>
+<text x="43" y="190" text-anchor="middle" fill="#eeede8" font-weight="600" font-size="22" >K</text>
+<text x="841" y="678" text-anchor="end" fill="#eeede8" font-weight="600" font-size="23" >MPa</text>
+<path d="M126.00 272.10L166.00 278.91L206.00 285.73L246.00 292.54L286.00 298.79L326.00 305.61L366.00 312.42L406.00 320.38L446.00 327.76L486.00 335.71L526.00 344.23L566.00 353.89L606.00 364.11L646.00 376.04L686.00 390.24L726.00 406.14L766.00 423.75L806.00 447.04L817.20 472.60L817.20 472.60L806.00 492.48L766.00 512.36L726.00 522.58L686.00 531.10L646.00 538.49L606.00 544.74L566.00 549.85L526.00 554.39L486.00 558.37L446.00 561.78L406.00 565.18L366.00 568.02L326.00 570.30L286.00 572.57L246.00 574.84L206.00 576.54L166.00 578.25L126.00 579.38Z" fill="#231915" stroke="none" stroke-linejoin="round" stroke-width="0"/>
+<path d="M126.00 272.10L166.00 278.91L206.00 285.73L246.00 292.54L286.00 298.79L326.00 305.61L366.00 312.42L406.00 320.38L446.00 327.76L486.00 335.71L526.00 344.23L566.00 353.89L606.00 364.11L646.00 376.04L686.00 390.24L726.00 406.14L766.00 423.75L806.00 447.04L817.20 472.60" fill="none" stroke="#ff4f1f" stroke-linejoin="round" stroke-width="5"/>
+<path d="M126.00 579.38L166.00 578.25L206.00 576.54L246.00 574.84L286.00 572.57L326.00 570.30L366.00 568.02L406.00 565.18L446.00 561.78L486.00 558.37L526.00 554.39L566.00 549.85L606.00 544.74L646.00 538.49L686.00 531.10L726.00 522.58L766.00 512.36L806.00 492.48L817.20 472.60" fill="none" stroke="#bebdb5" stroke-linejoin="round" stroke-width="3" stroke-dasharray="9 7"/>
+<path d="M286.0 298.79200000000003L286.0 643" fill="none" stroke="#bebdb5" stroke-width="1.5" stroke-dasharray="6 7"/>
+<circle cx="286" cy="298.792" r="8" fill="#eeede8" stroke="#ff4f1f" stroke-width="4"/>
+<g font-size="23" font-weight="700" fill="#eeede8">
+  <path d="M286 273.8V330.6" stroke="#eeede8" stroke-width="2" stroke-dasharray="4 5"/>
+  <circle cx="286" cy="273.8" r="6.5" fill="#ff754e" stroke="#0d0d0d" stroke-width="2"/>
+  <circle cx="286" cy="330.6" r="6.5" fill="#ff754e" stroke="#0d0d0d" stroke-width="2"/>
+  <path d="M286 273.8V247H269M286 330.6V360H269" fill="none" stroke="#ff754e" stroke-width="2"/>
+  <text x="262" y="254" text-anchor="end">650 K</text>
+  <text x="262" y="368" text-anchor="end">550 K</text>
+  <text x="309" y="285">606 K</text>
+</g>
+<path d="M446.0 327.76000000000005L446.0 643" fill="none" stroke="#bebdb5" stroke-width="1.5" stroke-dasharray="6 7"/>
+<circle cx="446" cy="327.76" r="8" fill="#eeede8" stroke="#ff4f1f" stroke-width="4"/>
+<text x="460.0" y="306.76000000000005" text-anchor="middle" fill="#eeede8" font-weight="700" font-size="24" >555 K</text>
+<path d="M766.0 423.752L766.0 643" fill="none" stroke="#bebdb5" stroke-width="1.5" stroke-dasharray="6 7"/>
+<circle cx="766" cy="423.752" r="8" fill="#eeede8" stroke="#ff4f1f" stroke-width="4"/>
+<text x="766.0" y="380.752" text-anchor="middle" fill="#eeede8" font-weight="700" font-size="24" >386 K</text>
+<text x="441" y="449" text-anchor="middle" fill="#eeede8" font-weight="650" font-size="27" >微小降压后降温</text>
+<text x="615" y="233" text-anchor="middle" fill="#eeede8" font-weight="650" font-size="26" >微小降压后升温</text>
+<path d="M878 177L878 680" fill="none" stroke="#494944" stroke-width="2"/>
+<path d="M911 209L969 209" fill="none" stroke="#ff4f1f" stroke-width="5"/>
+<text x="984" y="217" text-anchor="start" fill="#eeede8" font-weight="700" font-size="25" >上支 · 近似值</text>
+<path d="M911 547L969 547" fill="none" stroke="#bebdb5" stroke-width="5" stroke-dasharray="9 7"/>
+<text x="984" y="555" text-anchor="start" fill="#eeede8" font-weight="700" font-size="25" >下支 · 近似值</text>
+<text x="911" y="282" text-anchor="start" fill="#eeede8" font-weight="500" font-size="25" font-family="Menlo, Consolas, monospace">10 MPa</text>
+<text x="1234" y="282" text-anchor="end" fill="#ff754e" font-weight="700" font-size="26" font-family="Menlo, Consolas, monospace">606 K</text>
+<path d="M911 303L1235 303" fill="none" stroke="#494944" stroke-width="1"/>
+<text x="911" y="349" text-anchor="start" fill="#eeede8" font-weight="500" font-size="25" font-family="Menlo, Consolas, monospace">20 MPa</text>
+<text x="1234" y="349" text-anchor="end" fill="#ff754e" font-weight="700" font-size="26" font-family="Menlo, Consolas, monospace">555 K</text>
+<path d="M911 370L1235 370" fill="none" stroke="#494944" stroke-width="1"/>
+<text x="911" y="416" text-anchor="start" fill="#eeede8" font-weight="500" font-size="25" font-family="Menlo, Consolas, monospace">40 MPa</text>
+<text x="1234" y="416" text-anchor="end" fill="#ff754e" font-weight="700" font-size="26" font-family="Menlo, Consolas, monospace">386 K</text>
+<path d="M911 437L1235 437" fill="none" stroke="#494944" stroke-width="1"/>
+<text x="911" y="493" text-anchor="start" fill="#bebdb5" font-weight="500" font-size="24" >上支处一阶温变约为零。</text>
+<text x="911" y="607" text-anchor="start" fill="#bebdb5" font-weight="500" font-size="25" >两支在 43.2 MPa、</text>
+<text x="911" y="645" text-anchor="start" fill="#bebdb5" font-weight="500" font-size="25" >300 K 处相接。</text>
+<path d="M42 708L1238 708" fill="none" stroke="#494944" stroke-width="2"/>
+<rect x="43" y="743" width="12" height="12" fill="#ff4f1f" stroke="none" stroke-width="2"/>
+<text x="74" y="759" text-anchor="start" fill="#eeede8" font-weight="600" font-size="23" >手册表 2-152　 /　 压力由 bar 换算为 MPa，分段线性插值。</text>
+<text x="1235" y="759" text-anchor="end" fill="#bebdb5" font-weight="500" font-size="22" >0 bar 仅作低压极限</text>
+</svg>
